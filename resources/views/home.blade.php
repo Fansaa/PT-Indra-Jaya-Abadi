@@ -1,7 +1,6 @@
 @extends('layouts.app')
 @section('content')
     @include('partials.home.hero')
-    @include('partials.home.hero-cards')
     @include('partials.home.about')
     @include('partials.home.services')
     @include('partials.home.projects')
