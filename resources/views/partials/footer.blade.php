@@ -1,5 +1,5 @@
 <footer class="bg-navy-dark text-white/70 mt-0">
-    <div class="max-w-7xl mx-auto px-5 py-12 grid md:grid-cols-3 gap-8">
+    <div class="max-w-7xl mx-auto px-5 py-20 grid md:grid-cols-3 gap-12">
         <div>
             <div class="text-white font-bold text-lg mb-2">{{ setting('company_name') }}</div>
             <p class="text-sm">{{ setting('tagline') }}</p>
@@ -14,7 +14,7 @@
             <span class="w-8 h-8 bg-navy rounded"></span>
         </div>
     </div>
-    <div class="border-t border-white/10 text-center text-xs py-4">
+    <div class="border-t border-white/10 text-center text-xs py-6">
         © {{ date('Y') }} {{ setting('company_name') }}. All rights reserved.
     </div>
 </footer>
