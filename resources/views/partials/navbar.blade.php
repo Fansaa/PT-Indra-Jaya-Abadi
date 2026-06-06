@@ -3,14 +3,14 @@
         <a href="{{ url('/') }}" class="flex items-center gap-3 shrink-0">
             <img src="{{ asset('images/logo.png') }}" alt="{{ setting('company_name') }}" class="h-12 w-auto">
         </a>
-        <div class="hidden lg:flex items-center gap-5 text-sm text-white/90">
+        <div class="hidden lg:flex items-center gap-5 text-sm text-white/90 ml-auto">
             <a href="{{ url('/') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.home') }}</a>
             <a href="{{ url('/about') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.about') }}</a>
             <a href="{{ url('/projects') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.projects') }}</a>
             <a href="{{ url('/gallery') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.gallery') }}</a>
             <a href="{{ url('/equipment') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.equipment') }}</a>
         </div>
-        <span class="hidden lg:flex ml-auto gap-1 text-xs border border-white/30 rounded px-2 py-1">
+        <span class="hidden lg:flex ml-10 gap-1 text-xs border border-white/30 rounded px-2 py-1">
             <a href="{{ route('locale.switch', 'id') }}" class="{{ app()->getLocale()==='id' ? 'text-primary font-bold' : 'text-white/70 hover:text-white' }}">ID</a>
             <span class="text-white/30">|</span>
             <a href="{{ route('locale.switch', 'en') }}" class="{{ app()->getLocale()==='en' ? 'text-primary font-bold' : 'text-white/70 hover:text-white' }}">EN</a>
