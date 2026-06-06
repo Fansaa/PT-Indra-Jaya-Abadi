@@ -1,6 +1,6 @@
 <?php
 return [
-    'nav' => ['services' => 'Layanan', 'projects' => 'Proyek',
+    'nav' => ['home' => 'Home', 'about' => 'Tentang', 'services' => 'Layanan', 'projects' => 'Proyek',
         'gallery' => 'Galeri', 'equipment' => 'Alat Berat', 'contact' => 'Kontak'],
     'hero' => ['cta_services' => 'Lihat Layanan', 'cta_contact' => 'Hubungi Kami'],
     'stats' => ['years' => 'Tahun Pengalaman', 'projects' => 'Proyek',

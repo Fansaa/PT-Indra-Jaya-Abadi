@@ -9,8 +9,10 @@ export function initLightbox() {
             lb.classList.add('flex');
         });
     });
-    lb.addEventListener('click', () => {
-        lb.classList.add('hidden');
-        lb.classList.remove('flex');
+    lb.addEventListener('click', (e) => {
+        if (e.target === lb || e.target.id === 'lightbox-close') {
+            lb.classList.add('hidden');
+            lb.classList.remove('flex');
+        }
     });
 }

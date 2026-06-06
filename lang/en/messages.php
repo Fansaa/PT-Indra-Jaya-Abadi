@@ -1,6 +1,6 @@
 <?php
 return [
-    'nav' => ['services' => 'Services', 'projects' => 'Projects',
+    'nav' => ['home' => 'Home', 'about' => 'About', 'services' => 'Services', 'projects' => 'Projects',
         'gallery' => 'Gallery', 'equipment' => 'Equipment', 'contact' => 'Contact'],
     'hero' => ['cta_services' => 'Our Services', 'cta_contact' => 'Contact Us'],
     'stats' => ['years' => 'Years of Experience', 'projects' => 'Projects',

@@ -1,22 +1,44 @@
 @extends('layouts.app')
 @section('title', __('messages.nav.equipment'))
 @section('content')
-<section class="pt-32 pb-20 bg-white min-h-screen">
+<x-page-header title="{{ __('messages.nav.equipment') }}" subtitle="PT Indra Jaya Abadi menyediakan berbagai macam alat berat." />
+<section class="bg-white py-16 min-h-screen">
     <div class="max-w-7xl mx-auto px-5">
-        <h1 class="text-ink text-4xl font-black mb-8">{{ __('messages.nav.equipment') }}</h1>
-        <div class="grid md:grid-cols-3 gap-5">
-            @foreach($equipment as $item)
-                <div class="reveal bg-surface rounded-lg overflow-hidden">
-                    <div class="h-40 bg-navy flex items-center justify-center text-white/30 text-xs">
-                        @if($item->image)<img src="{{ asset('storage/'.$item->image) }}" class="w-full h-full object-cover" alt="">@else Foto @endif
+        @if($equipment->isNotEmpty())
+            <div class="grid md:grid-cols-3 gap-6">
+                @foreach($equipment as $item)
+                    <div class="reveal bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
+                        <div class="h-52 overflow-hidden bg-navy-dark">
+                            @if($item->image)
+                                <img src="{{ asset('storage/'.$item->image) }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="{{ $item->localized('name') }}">
+                            @else
+                                <img src="{{ asset('images/alat-berat.jpg') }}" class="w-full h-full object-cover" alt="{{ $item->localized('name') }}">
+                            @endif
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-ink font-bold text-lg mb-1">{{ $item->localized('name') }}</h3>
+                            <p class="text-primary text-sm font-medium mb-2">{{ $item->type }}</p>
+                            @if($item->localized('description'))
+                                <p class="text-muted text-sm">{{ $item->localized('description') }}</p>
+                            @endif
+                            @if(!empty($item->specs))
+                                <div class="mt-3 pt-3 border-t border-slate-200 grid grid-cols-2 gap-1">
+                                    @foreach($item->specs as $k => $v)
+                                        <div class="text-xs"><span class="text-muted">{{ $k }}:</span> <span class="text-ink font-medium">{{ $v }}</span></div>
+                                    @endforeach
+                                </div>
+                            @endif
+                            <div class="mt-3 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full {{ $item->available ? 'bg-green-500' : 'bg-red-400' }}"></span>
+                                <span class="text-xs text-muted">{{ $item->available ? 'Tersedia' : 'Tidak Tersedia' }}</span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="p-4">
-                        <h3 class="text-ink font-bold">{{ $item->localized('name') }}</h3>
-                        <p class="text-muted text-xs">{{ $item->type }}</p>
-                    </div>
-                </div>
-            @endforeach
-        </div>
+                @endforeach
+            </div>
+        @else
+            <p class="text-muted text-center py-20">Data alat berat belum tersedia.</p>
+        @endif
     </div>
 </section>
 @endsection
