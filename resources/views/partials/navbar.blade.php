@@ -1,7 +1,7 @@
 <header id="site-nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
     <nav class="max-w-7xl mx-auto px-5 py-3 flex items-center justify-between">
         <a href="{{ url('/') }}" class="flex items-center gap-3">
-            <img src="{{ asset('images/logo_main.png') }}" alt="{{ setting('company_name') }}" class="h-10 w-auto">
+            <img src="{{ asset('images/logo.png') }}" alt="{{ setting('company_name') }}" class="h-12 w-auto">
         </a>
         <div class="hidden lg:flex items-center gap-5 text-sm text-white/90">
             <a href="{{ url('/') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.home') }}</a>
