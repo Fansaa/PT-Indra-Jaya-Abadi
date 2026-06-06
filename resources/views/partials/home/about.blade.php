@@ -1,5 +1,5 @@
-<section id="about" class="bg-surface py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section id="about" class="bg-surface min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <div class="grid md:grid-cols-2 gap-12 items-center">
             <div>
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.about') }}</p>

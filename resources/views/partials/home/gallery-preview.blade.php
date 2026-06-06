@@ -1,5 +1,5 @@
-<section class="bg-surface py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-surface min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <div class="flex items-center justify-between mb-8">
             <div>
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-2 uppercase">Galeri Projects</p>

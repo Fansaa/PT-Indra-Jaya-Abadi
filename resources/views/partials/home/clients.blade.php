@@ -1,5 +1,5 @@
-<section class="bg-navy-dark py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-navy-dark min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.sections.clients') }}</p>
         <h3 class="text-white text-2xl font-black text-center mb-10">Klien & Mitra Kami</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">

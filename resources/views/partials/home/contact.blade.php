@@ -1,5 +1,5 @@
-<section id="contact" class="bg-surface py-20">
-    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-10">
+<section id="contact" class="bg-surface min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full grid md:grid-cols-2 gap-10">
         <div>
             <p class="text-primary text-xs font-bold tracking-[0.3em] mb-2">{{ __('messages.sections.contact') }}</p>
             <h2 class="text-ink text-3xl font-black mb-6">{{ __('messages.sections.contact') }}</h2>
