@@ -1,4 +1,4 @@
-<section id="about" class="bg-surface min-h-screen flex items-center py-20">
+<section id="about" class="bg-surface min-h-screen flex items-center pt-32 pb-20">
     <div class="max-w-7xl mx-auto px-5 w-full">
         <div class="grid md:grid-cols-2 gap-12 items-center">
             <div>

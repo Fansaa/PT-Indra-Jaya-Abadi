@@ -5,7 +5,7 @@
         <div class="absolute inset-0 bg-gradient-to-r from-navy-dark/90 via-navy-dark/75 to-navy-dark/40"></div>
     </div>
 
-    <div class="relative z-10 max-w-7xl mx-auto px-5 w-full pt-24 pb-16">
+    <div class="relative z-10 max-w-7xl mx-auto px-5 w-full pt-24 pb-36">
         <div class="max-w-2xl">
             <p class="text-primary text-xs font-bold tracking-[0.3em] mb-5 uppercase">{{ __('messages.hero.tagline') }}</p>
             <h1 id="hero-title" class="text-white text-5xl md:text-6xl font-black leading-tight mb-6">
