@@ -10,7 +10,7 @@
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid md:grid-cols-2 gap-12 items-start">
             <div>
-                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">— Introduction</p>
+                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Introduction</p>
                 <h2 class="text-ink text-3xl font-black mb-6">PT Indra Jaya Abadi</h2>
                 <p class="text-muted leading-relaxed mb-4">
                     PT Indra Jaya Abadi adalah perusahaan kontraktor yang bergerak dalam bidang pekerjaan sipil, pengadaan alat berat dan konstruksi yang menawarkan sistem pekerjaan terpadu dan melakukan bisnis di seluruh Indonesia.
@@ -39,7 +39,7 @@
 {{-- Vision & Mission --}}
 <section class="bg-navy-dark py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">— Vision & Mission</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">Vision & Mission</p>
         <div class="grid md:grid-cols-2 gap-8 mt-8">
             <div class="bg-navy/50 border border-white/10 rounded-xl p-8">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">V</div>
@@ -62,7 +62,7 @@
 {{-- Culture PINTAR --}}
 <section class="bg-surface py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">— Culture of Company</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">Culture of Company</p>
         <h2 class="text-ink text-3xl font-black text-center mb-10">Nilai-Nilai PINTAR</h2>
         <div class="grid md:grid-cols-3 gap-5">
             @foreach([
@@ -86,7 +86,7 @@
 {{-- Scope of Company --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">— Scope of Company</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Scope of Company</p>
         <h2 class="text-ink text-3xl font-black mb-10">Lingkup Pekerjaan</h2>
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
@@ -152,7 +152,7 @@
         <div class="grid md:grid-cols-2 gap-10 items-center">
             <img src="{{ asset('images/Pekerjaan-saluran-water-discharge.jpg') }}" class="rounded-xl w-full h-64 object-cover" alt="">
             <div>
-                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">— Civil Struktur</p>
+                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Civil Struktur</p>
                 <h2 class="text-ink text-2xl font-black mb-5">Civil Struktur Foundation</h2>
                 <ul class="space-y-2">
                     @foreach(['Cut and fill','Bench slope excavation','Shore protection','Reclamation'] as $item)
@@ -170,7 +170,7 @@
 {{-- Corporation Partnership --}}
 <section class="bg-navy-dark py-16">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">— Corporation Partnership</p>
+        <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">Corporation Partnership</p>
         <h3 class="text-white text-2xl font-black text-center mb-8">Mitra Perusahaan</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             @foreach([
@@ -195,7 +195,7 @@
 {{-- Legalitas --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">— Legalitas</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Legalitas</p>
         <h2 class="text-ink text-3xl font-black mb-10">Dokumen Legalitas</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
             @foreach([

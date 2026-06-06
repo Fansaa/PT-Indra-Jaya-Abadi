@@ -1,6 +1,6 @@
 <section id="legality" class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">— {{ __('messages.sections.legality') }}</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.legality') }}</p>
         <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.sections.legality') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
             @foreach([

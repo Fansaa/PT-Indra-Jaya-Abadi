@@ -2,10 +2,10 @@
     <div class="max-w-7xl mx-auto px-5">
         <div class="flex items-center justify-between mb-8">
             <div>
-                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-2 uppercase">— Galeri Projects</p>
+                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-2 uppercase">Galeri Projects</p>
                 <h2 class="text-ink text-3xl font-black">Foto Proyek</h2>
             </div>
-            <a href="{{ route('gallery.index') }}" class="text-primary border-b border-primary hover:text-yellow-500 transition-colors">{{ __('messages.common.view_all') }} →</a>
+            <a href="{{ route('gallery.index') }}" class="text-primary border-b border-primary hover:text-yellow-500 transition-colors">{{ __('messages.common.view_all') }}</a>
         </div>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
             @foreach([
