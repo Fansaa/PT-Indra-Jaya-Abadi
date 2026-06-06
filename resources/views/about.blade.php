@@ -64,7 +64,7 @@
     <div class="max-w-7xl mx-auto px-5">
         <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">Culture of Company</p>
         <h2 class="text-ink text-3xl font-black text-center mb-10">Nilai-Nilai PINTAR</h2>
-        <div class="grid md:grid-cols-3 gap-5">
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             @foreach([
                 ['P','Profesional','PT Indra Jaya Abadi memberikan pelayanan profesional dan terbaik dalam proses layanan dan pekerjaan dengan sepenuh hati.'],
                 ['I','Integritas','Kami selalu mengedepankan integritas tinggi untuk memastikan komitmen kami terhadap project-project yang kami kerjakan.'],
@@ -73,10 +73,10 @@
                 ['A','Awesome','Memberikan hasil pekerjaan yang luar biasa melampaui ekspektasi klien dalam setiap proyek yang kami tangani.'],
                 ['R','Relationship','Mengedepankan hubungan baik / partnership dengan tim dan juga rekan bisnis serta klien kami, baik nasional maupun internasional.'],
             ] as [$letter, $name, $desc])
-                <div class="reveal bg-white rounded-xl p-6 border-l-4 border-primary shadow-sm">
-                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-black font-black text-lg mb-3">{{ $letter }}</div>
-                    <h4 class="text-ink font-bold mb-2">{{ $name }}</h4>
-                    <p class="text-muted text-sm leading-relaxed">{{ $desc }}</p>
+                <div class="reveal bg-white rounded-xl p-5 border-t-4 border-primary shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                    <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-2xl mb-4">{{ $letter }}</div>
+                    <h4 class="text-ink font-bold text-sm mb-2">{{ $name }}</h4>
+                    <p class="text-muted text-xs leading-relaxed">{{ $desc }}</p>
                 </div>
             @endforeach
         </div>
