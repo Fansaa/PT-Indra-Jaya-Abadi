@@ -1,8 +1,8 @@
 <section class="relative min-h-screen flex items-center overflow-hidden">
     {{-- Background image --}}
     <div class="absolute inset-0">
-        <img src="{{ asset('images/bg_head1-1024x421.jpg') }}" alt="PT Indra Jaya Abadi" class="w-full h-full object-cover">
-        <div class="absolute inset-0 bg-navy-dark/40"></div>
+        <img src="{{ asset('images/alat-berat2.jpeg') }}" alt="PT Indra Jaya Abadi" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-dark/90 via-navy-dark/70 to-navy-dark/40"></div>
     </div>
 
     <div class="relative z-10 max-w-7xl mx-auto px-5 w-full pt-24 pb-16">
