@@ -9,7 +9,6 @@
             <a href="{{ url('/projects') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.projects') }}</a>
             <a href="{{ url('/gallery') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.gallery') }}</a>
             <a href="{{ url('/equipment') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.equipment') }}</a>
-            <a href="{{ url('/#contact') }}" class="bg-primary text-black px-4 py-2 rounded font-bold hover:bg-yellow-400 transition-colors">{{ __('messages.nav.contact') }}</a>
             <span class="flex gap-1 text-xs border border-white/30 rounded px-2 py-1">
                 <a href="{{ route('locale.switch', 'id') }}" class="{{ app()->getLocale()==='id' ? 'text-primary font-bold' : 'text-white/70 hover:text-white' }}">ID</a>
                 <span class="text-white/30">|</span>
@@ -24,7 +23,6 @@
         <a href="{{ url('/projects') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.projects') }}</a>
         <a href="{{ url('/gallery') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.gallery') }}</a>
         <a href="{{ url('/equipment') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.equipment') }}</a>
-        <a href="{{ url('/#contact') }}" class="block text-primary font-bold py-2">{{ __('messages.nav.contact') }}</a>
         <div class="flex gap-2 pt-2 border-t border-white/10">
             <a href="{{ route('locale.switch', 'id') }}" class="{{ app()->getLocale()==='id' ? 'text-primary font-bold' : 'text-white/50' }} text-sm">ID</a>
             <span class="text-white/30 text-sm">|</span>
