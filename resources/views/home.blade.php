@@ -5,7 +5,6 @@
     @include('partials.home.services')
     @include('partials.home.projects')
     @include('partials.home.gallery-preview')
-    @include('partials.home.legality')
     @include('partials.home.clients')
     @include('partials.home.contact')
 @endsection
