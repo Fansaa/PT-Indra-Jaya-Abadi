@@ -14,7 +14,7 @@
             <span class="w-8 h-8 bg-navy rounded"></span>
         </div>
     </div>
-    <div class="border-t border-white/10 text-center text-xs py-6">
+    <div class="border-t border-white/10 text-center text-sm py-6">
         © {{ date('Y') }} {{ setting('company_name') }}. All rights reserved.
     </div>
 </footer>
