@@ -1,14 +1,14 @@
 <?php
-
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\LocaleController;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\ProjectController;
+use App\Http\Controllers\GalleryController;
+use App\Http\Controllers\EquipmentController;
 
-// Routes dibangun bertahap sesuai plan (Task 4, 10, 11, 12).
 Route::get('/locale/{locale}', [LocaleController::class, 'switch'])->name('locale.switch');
-
 Route::get('/', [HomeController::class, 'index'])->name('home');
-
-// Stub routes - will be replaced in Task 11
-Route::get('/projects/{project}', fn() => '')->name('projects.show');
-Route::get('/projects', fn() => '')->name('projects.index');
+Route::get('/projects', [ProjectController::class, 'index'])->name('projects.index');
+Route::get('/projects/{project}', [ProjectController::class, 'show'])->name('projects.show');
+Route::get('/gallery', [GalleryController::class, 'index'])->name('gallery.index');
+Route::get('/equipment', [EquipmentController::class, 'index'])->name('equipment.index');
