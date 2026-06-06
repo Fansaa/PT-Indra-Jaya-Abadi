@@ -4,14 +4,10 @@
             <div>
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.about') }}</p>
                 <h2 class="text-ink text-3xl md:text-4xl font-black mb-5">{{ setting('company_name') }}</h2>
-                <p class="text-muted leading-relaxed mb-4">
-                    PT Indra Jaya Abadi adalah perusahaan kontraktor yang bergerak dalam bidang pekerjaan sipil, pengadaan alat berat dan konstruksi yang menawarkan sistem pekerjaan terpadu dan melakukan bisnis di seluruh Indonesia.
-                </p>
-                <p class="text-muted leading-relaxed mb-6">
-                    Ditetapkan pada tahun 2006 dengan Akta Pendirian No. 93 tanggal 14 Agustus 2006. Berpengalaman dalam berbagai project dan didukung dengan staff management serta teknisi-teknisi terampil, kami terus melakukan ekspansi dan inovasi untuk mendukung berbagai sektor industri.
-                </p>
+                <p class="text-muted leading-relaxed mb-4">{{ __('messages.about_section.desc1') }}</p>
+                <p class="text-muted leading-relaxed mb-6">{{ __('messages.about_section.desc2') }}</p>
                 <a href="{{ url('/about') }}" class="inline-flex items-center gap-2 bg-primary text-black px-6 py-3 rounded font-bold hover:bg-yellow-400 transition-colors">
-                    Selengkapnya
+                    {{ __('messages.common.read_more') }}
                 </a>
             </div>
             <div class="grid grid-cols-2 gap-3">

@@ -7,12 +7,12 @@
 
     <div class="relative z-10 max-w-7xl mx-auto px-5 w-full pt-24 pb-16">
         <div class="max-w-2xl">
-            <p class="text-primary text-xs font-bold tracking-[0.3em] mb-5 uppercase">Civil Work Specialist & Rental Heavy Equipment</p>
+            <p class="text-primary text-xs font-bold tracking-[0.3em] mb-5 uppercase">{{ __('messages.hero.tagline') }}</p>
             <h1 id="hero-title" class="text-white text-5xl md:text-6xl font-black leading-tight mb-6">
                 PT Indra Jaya<br><span class="text-primary">Abadi</span>
             </h1>
             <p class="text-white/75 text-base md:text-lg mb-8 leading-relaxed max-w-xl">
-                Perusahaan kontraktor yang bergerak dalam bidang pekerjaan sipil, pengadaan alat berat dan konstruksi yang menawarkan sistem pekerjaan terpadu dan melakukan bisnis di seluruh Indonesia. Berpengalaman sejak 2006 didukung staff management dan teknisi-teknisi terampil.
+                {{ __('messages.hero.description') }}
             </p>
             <div class="flex flex-wrap gap-3 mb-14">
                 <a href="#services" class="bg-primary text-black px-7 py-3 rounded font-bold hover:bg-yellow-400 transition-colors">{{ __('messages.hero.cta_services') }}</a>
@@ -28,5 +28,4 @@
             </div>
         </div>
     </div>
-
 </section>

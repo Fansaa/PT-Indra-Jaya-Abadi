@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', __('messages.nav.equipment'))
 @section('content')
-<x-page-header title="{{ __('messages.nav.equipment') }}" subtitle="PT Indra Jaya Abadi menyediakan berbagai macam alat berat." />
+<x-page-header title="{{ __('messages.nav.equipment') }}" subtitle="{{ __('messages.pages.equipment_subtitle') }}" />
 <section class="bg-white py-16 min-h-screen">
     <div class="max-w-7xl mx-auto px-5">
         @if($equipment->isNotEmpty())
@@ -30,14 +30,14 @@
                             @endif
                             <div class="mt-3 flex items-center gap-2">
                                 <span class="w-2 h-2 rounded-full {{ $item->available ? 'bg-green-500' : 'bg-red-400' }}"></span>
-                                <span class="text-xs text-muted">{{ $item->available ? 'Tersedia' : 'Tidak Tersedia' }}</span>
+                                <span class="text-xs text-muted">{{ $item->available ? __('messages.pages.equipment_available') : __('messages.pages.equipment_unavailable') }}</span>
                             </div>
                         </div>
                     </div>
                 @endforeach
             </div>
         @else
-            <p class="text-muted text-center py-20">Data alat berat belum tersedia.</p>
+            <p class="text-muted text-center py-20">{{ __('messages.pages.equipment_empty') }}</p>
         @endif
     </div>
 </section>

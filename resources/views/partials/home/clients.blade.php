@@ -1,7 +1,7 @@
 <section class="bg-navy-dark min-h-screen flex items-center py-20">
     <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.sections.clients') }}</p>
-        <h3 class="text-white text-2xl font-black text-center mb-10">Klien & Mitra Kami</h3>
+        <h3 class="text-white text-2xl font-black text-center mb-10">{{ __('messages.clients_section.title') }}</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
             @foreach([
                 ['PT PLN (Persero)','Perusahaan Listrik Negara'],
@@ -16,7 +16,7 @@
             @endforeach
         </div>
         <div class="border-t border-white/10 pt-8">
-            <p class="text-white/30 text-xs font-bold tracking-[0.3em] text-center mb-4 uppercase">Corporation Partnership</p>
+            <p class="text-white/30 text-xs font-bold tracking-[0.3em] text-center mb-4 uppercase">{{ __('messages.clients_section.partnership_label') }}</p>
             <div class="flex flex-wrap gap-3 justify-center">
                 @foreach([
                     'But. Beijing Power Electrical Company',

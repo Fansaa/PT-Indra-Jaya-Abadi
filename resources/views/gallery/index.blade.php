@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', __('messages.nav.gallery'))
 @section('content')
-<x-page-header title="{{ __('messages.nav.gallery') }}" subtitle="Dokumentasi foto dari berbagai proyek yang telah kami kerjakan." />
+<x-page-header title="{{ __('messages.nav.gallery') }}" subtitle="{{ __('messages.pages.gallery_subtitle') }}" />
 <section class="bg-white py-16 min-h-screen">
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="gallery-grid">

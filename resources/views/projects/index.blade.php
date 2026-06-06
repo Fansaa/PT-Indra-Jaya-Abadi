@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('title', __('messages.nav.projects'))
 @section('content')
-<x-page-header title="{{ __('messages.sections.projects') }}" subtitle="Berikut ini beberapa project yang sudah kami kerjakan." />
+<x-page-header title="{{ __('messages.sections.projects') }}" subtitle="{{ __('messages.pages.projects_subtitle') }}" />
 <section class="bg-white py-16 min-h-screen">
     <div class="max-w-7xl mx-auto px-5">
         <div class="flex gap-2 mb-8 flex-wrap" id="project-filters">

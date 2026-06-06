@@ -3,28 +3,22 @@
 @section('meta', 'PT Indra Jaya Abadi adalah perusahaan kontraktor pekerjaan sipil, alat berat, dan konstruksi berpengalaman sejak 2006.')
 @section('content')
 
-<x-page-header title="Tentang Kami" subtitle="Kenali lebih jauh PT Indra Jaya Abadi." />
+<x-page-header title="{{ __('messages.sections.about') }}" subtitle="{{ __('messages.about_page.intro_label') }}" />
 
 {{-- Introduction --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid md:grid-cols-2 gap-12 items-start">
             <div>
-                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Introduction</p>
+                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.intro_label') }}</p>
                 <h2 class="text-ink text-3xl font-black mb-6">PT Indra Jaya Abadi</h2>
-                <p class="text-muted leading-relaxed mb-4">
-                    PT Indra Jaya Abadi adalah perusahaan kontraktor yang bergerak dalam bidang pekerjaan sipil, pengadaan alat berat dan konstruksi yang menawarkan sistem pekerjaan terpadu dan melakukan bisnis di seluruh Indonesia.
-                </p>
-                <p class="text-muted leading-relaxed mb-4">
-                    Ditetapkan pada tahun 2006 dengan Akta Pendirian No. 93 tanggal 14 Agustus 2006. Perusahaan yang masih satu kepemilikan antara lain:
-                </p>
+                <p class="text-muted leading-relaxed mb-4">{{ __('messages.about_page.desc1') }}</p>
+                <p class="text-muted leading-relaxed mb-4">{{ __('messages.about_page.desc2') }}</p>
                 <ul class="mb-4 space-y-1">
                     <li class="flex items-center gap-2 text-muted"><span class="text-primary">▪</span> PT Waringin Jaya Abadi</li>
                     <li class="flex items-center gap-2 text-muted"><span class="text-primary">▪</span> PT Jagat Baratama</li>
                 </ul>
-                <p class="text-muted leading-relaxed">
-                    Berpengalaman selama bertahun-tahun dalam berbagai project dan didukung dengan staff management serta teknisi-teknisi terampil, kami terus melakukan ekspansi dan inovasi untuk mendukung berbagai sektor industri dalam berbagai lokasi project.
-                </p>
+                <p class="text-muted leading-relaxed">{{ __('messages.about_page.desc3') }}</p>
             </div>
             <div class="grid grid-cols-2 gap-3">
                 <img src="{{ asset('images/IMG-20130702-00431_n.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
@@ -39,21 +33,17 @@
 {{-- Vision & Mission --}}
 <section class="bg-navy-dark py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">Vision & Mission</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.vision_mission_label') }}</p>
         <div class="grid md:grid-cols-2 gap-8 mt-8">
             <div class="bg-navy/50 border border-white/10 rounded-xl p-8">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">V</div>
-                <h3 class="text-white text-xl font-black mb-4">Visi</h3>
-                <p class="text-white/70 leading-relaxed">
-                    Menjadi perusahaan yang memegang teguh amanat sebagai landasan perkembangan kearah yang lebih baik.
-                </p>
+                <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.vision_title') }}</h3>
+                <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.vision_text') }}</p>
             </div>
             <div class="bg-navy/50 border border-white/10 rounded-xl p-8">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">M</div>
-                <h3 class="text-white text-xl font-black mb-4">Misi</h3>
-                <p class="text-white/70 leading-relaxed">
-                    Mewujudkan konsep profesional dan sumber daya yang mendukung untuk memberi kepuasan yang maksimal serta tepat waktu dalam setiap pekerjaan yang sedang ditangani.
-                </p>
+                <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.mission_title') }}</h3>
+                <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.mission_text') }}</p>
             </div>
         </div>
     </div>
@@ -62,21 +52,21 @@
 {{-- Culture PINTAR --}}
 <section class="bg-surface py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">Culture of Company</p>
-        <h2 class="text-ink text-3xl font-black text-center mb-10">Nilai-Nilai PINTAR</h2>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.culture_label') }}</p>
+        <h2 class="text-ink text-3xl font-black text-center mb-10">{{ __('messages.about_page.culture_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             @foreach([
-                ['P','Profesional','PT Indra Jaya Abadi memberikan pelayanan profesional dan terbaik dalam proses layanan dan pekerjaan dengan sepenuh hati.'],
-                ['I','Integritas','Kami selalu mengedepankan integritas tinggi untuk memastikan komitmen kami terhadap project-project yang kami kerjakan.'],
-                ['N','Nimble','Dengan mengimplementasikan sistem Smart, PT Indra Jaya Abadi siap dengan tantangan-tantangan global yang harus dihadapi.'],
-                ['T','Target of Work','Setiap pekerjaan diselesaikan tepat waktu sesuai target yang telah disepakati bersama klien kami.'],
-                ['A','Awesome','Memberikan hasil pekerjaan yang luar biasa melampaui ekspektasi klien dalam setiap proyek yang kami tangani.'],
-                ['R','Relationship','Mengedepankan hubungan baik / partnership dengan tim dan juga rekan bisnis serta klien kami, baik nasional maupun internasional.'],
-            ] as [$letter, $name, $desc])
+                ['P', 'pintar_p_name', 'pintar_p_desc'],
+                ['I', 'pintar_i_name', 'pintar_i_desc'],
+                ['N', 'pintar_n_name', 'pintar_n_desc'],
+                ['T', 'pintar_t_name', 'pintar_t_desc'],
+                ['A', 'pintar_a_name', 'pintar_a_desc'],
+                ['R', 'pintar_r_name', 'pintar_r_desc'],
+            ] as [$letter, $nameKey, $descKey])
                 <div class="reveal bg-white rounded-xl p-5 border-t-4 border-primary shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
                     <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-2xl mb-4">{{ $letter }}</div>
-                    <h4 class="text-ink font-bold text-sm mb-2">{{ $name }}</h4>
-                    <p class="text-muted text-xs leading-relaxed">{{ $desc }}</p>
+                    <h4 class="text-ink font-bold text-sm mb-2">{{ __('messages.about_page.'.$nameKey) }}</h4>
+                    <p class="text-muted text-xs leading-relaxed">{{ __('messages.about_page.'.$descKey) }}</p>
                 </div>
             @endforeach
         </div>
@@ -86,8 +76,8 @@
 {{-- Scope of Company --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Scope of Company</p>
-        <h2 class="text-ink text-3xl font-black mb-10">Lingkup Pekerjaan</h2>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.scope_label') }}</p>
+        <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.about_page.scope_title') }}</h2>
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
                 ['Civil Work', 'sipil1.jpg', [
@@ -98,7 +88,7 @@
                     'Road and Pavement','Graveling',
                     'Sanitasi & Drainase','U/G Facilities',
                 ]],
-                ['Konstruksi', 'konstruksi.jpg', [
+                [__('messages.about_page.construction_scope'), 'konstruksi.jpg', [
                     'Erection of Equipment',
                     'Piping Installation',
                     'Thermal Insulation',
@@ -152,10 +142,15 @@
         <div class="grid md:grid-cols-2 gap-10 items-center">
             <img src="{{ asset('images/Pekerjaan-saluran-water-discharge.jpg') }}" class="rounded-xl w-full h-64 object-cover" alt="">
             <div>
-                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Civil Struktur</p>
-                <h2 class="text-ink text-2xl font-black mb-5">Civil Struktur Foundation</h2>
+                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.civil_struct_label') }}</p>
+                <h2 class="text-ink text-2xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
                 <ul class="space-y-2">
-                    @foreach(['Cut and fill','Bench slope excavation','Shore protection','Reclamation'] as $item)
+                    @foreach([
+                        __('messages.about_page.civil_struct_item1'),
+                        __('messages.about_page.civil_struct_item2'),
+                        __('messages.about_page.civil_struct_item3'),
+                        __('messages.about_page.civil_struct_item4'),
+                    ] as $item)
                         <li class="flex items-center gap-3 text-muted">
                             <span class="w-6 h-6 bg-primary/20 rounded flex items-center justify-center text-primary text-xs font-bold shrink-0">✓</span>
                             {{ $item }}
@@ -170,8 +165,8 @@
 {{-- Corporation Partnership --}}
 <section class="bg-navy-dark py-16">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">Corporation Partnership</p>
-        <h3 class="text-white text-2xl font-black text-center mb-8">Mitra Perusahaan</h3>
+        <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
+        <h3 class="text-white text-2xl font-black text-center mb-8">{{ __('messages.about_page.partnership_title') }}</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             @foreach([
                 ['PT PLN (Persero)','Perusahaan Listrik Negara'],
@@ -195,8 +190,8 @@
 {{-- Legalitas --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">Legalitas</p>
-        <h2 class="text-ink text-3xl font-black mb-10">Dokumen Legalitas</h2>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.legality') }}</p>
+        <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
             @foreach([
                 ['Akta Pendirian','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
