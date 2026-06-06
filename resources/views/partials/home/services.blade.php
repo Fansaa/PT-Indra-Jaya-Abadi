@@ -1,6 +1,6 @@
 <section id="services" class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">— {{ __('messages.sections.services') }}</p>
+        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.services') }}</p>
         <h2 class="text-ink text-3xl md:text-4xl font-black mb-12">{{ __('messages.sections.services') }}</h2>
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
@@ -30,14 +30,7 @@
                         <h3 class="absolute bottom-4 left-4 text-white text-lg font-black">{{ $svc['title'] }}</h3>
                     </div>
                     <div class="p-5">
-                        <p class="text-muted text-sm mb-4">{{ $svc['desc'] }}</p>
-                        <ul class="space-y-1">
-                            @foreach($svc['items'] as $item)
-                                <li class="text-ink text-sm flex items-start gap-2">
-                                    <span class="text-primary mt-0.5 shrink-0">▪</span>{{ $item }}
-                                </li>
-                            @endforeach
-                        </ul>
+                        <p class="text-muted text-sm">{{ $svc['desc'] }}</p>
                     </div>
                 </div>
             @endforeach
