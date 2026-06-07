@@ -2,8 +2,8 @@
     <div class="max-w-7xl mx-auto px-5 w-full">
         <div class="flex items-end justify-between mb-12">
             <div>
-                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-4 uppercase">{{ app()->getLocale() === 'id' ? 'Proyek Terbaru' : 'Latest Projects' }}</p>
-                <h2 class="text-ink text-4xl md:text-5xl font-black">{{ app()->getLocale() === 'id' ? 'Proyek Terbaru' : 'Latest Projects' }}</h2>
+                <p class="text-primary text-xs font-bold tracking-[0.3em] mb-4 uppercase">{{ __('messages.sections.latest_projects') }}</p>
+                <h2 class="text-ink text-4xl md:text-5xl font-black">{{ __('messages.sections.latest_projects') }}</h2>
             </div>
             <a href="{{ route('projects.index') }}" class="text-primary border-b border-primary text-sm pb-0.5">{{ __('messages.common.view_all') }}</a>
         </div>

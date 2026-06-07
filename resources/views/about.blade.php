@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title', __('messages.sections.about').' — '.setting('company_name'))
-@section('meta', 'PT Indra Jaya Abadi adalah perusahaan kontraktor pekerjaan sipil, alat berat, dan konstruksi berpengalaman sejak 2006.')
+@section('meta', __('messages.about_page.meta_desc'))
 @section('content')
 
 <x-page-header title="{{ __('messages.sections.about') }}" subtitle="{{ __('messages.about_page.intro_label') }}" />
@@ -81,12 +81,12 @@
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
                 ['Civil Work', 'sipil1.jpg', [
-                    'Fondasi – Piling Bore Pile (Equivalent)',
+                    __('messages.about_page.civil_foundation'),
                     'Structure Concrete',
                     'Dike, Tank Foundation, Heavy Equipment Foundation',
                     'Retaining Wall','Paving',
                     'Road and Pavement','Graveling',
-                    'Sanitasi & Drainase','U/G Facilities',
+                    __('messages.about_page.civil_sanitation'),'U/G Facilities',
                 ]],
                 [__('messages.about_page.construction_scope'), 'konstruksi.jpg', [
                     'Erection of Equipment',
