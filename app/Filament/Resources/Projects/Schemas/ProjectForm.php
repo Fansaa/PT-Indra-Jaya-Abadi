@@ -4,8 +4,6 @@ namespace App\Filament\Resources\Projects\Schemas;
 
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\FileUpload;
-use Filament\Forms\Components\Select;
-use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Schema;
@@ -16,25 +14,24 @@ class ProjectForm
     {
         return $schema
             ->components([
-                TextInput::make('title_id')->label('Judul (ID)')->required(),
-                TextInput::make('title_en')->label('Title (EN)'),
-                TextInput::make('client')->label('Klien'),
-                Select::make('category')->label('Kategori')->options([
-                    'civil' => 'Pekerjaan Sipil',
-                    'construction' => 'Konstruksi',
-                    'equipment' => 'Alat Berat',
-                ])->required(),
-                TextInput::make('location')->label('Lokasi'),
-                Textarea::make('description_id')->label('Deskripsi (ID)')->rows(3),
-                Textarea::make('description_en')->label('Description (EN)')->rows(3),
-                DatePicker::make('start_date')->label('Mulai'),
-                DatePicker::make('end_date')->label('Selesai'),
+                TextInput::make('title_id')->label('Nama Proyek')->required(),
+                TextInput::make('client')->label('Owner'),
+                TextInput::make('location')->label('Lokasi Proyek'),
+                DatePicker::make('start_date')
+                    ->label('Bulan & Tahun Pelaksanaan')
+                    ->displayFormat('F Y')
+                    ->format('Y-m-d')
+                    ->closeOnDateSelection()
+                    ->placeholder('Kosongkan jika tidak ada'),
                 Toggle::make('featured')->label('Unggulan'),
                 FileUpload::make('images')
-                    ->label('Foto')
+                    ->label('Foto Proyek')
                     ->multiple()
                     ->image()
-                    ->directory('projects'),
+                    ->disk('public')
+                    ->directory('projects')
+                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/gif'])
+                    ->helperText('Gambar akan otomatis dikonversi ke WebP'),
             ]);
     }
 }

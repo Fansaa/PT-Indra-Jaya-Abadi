@@ -5,10 +5,12 @@ namespace App\Filament\Resources\Projects\Tables;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
+use Filament\Forms\Components\DatePicker;
 use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\Filter;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 
 class ProjectsTable
 {
@@ -16,19 +18,28 @@ class ProjectsTable
     {
         return $table
             ->columns([
-                TextColumn::make('title_id')->label('Judul')->searchable()->sortable(),
-                TextColumn::make('client')->label('Klien')->searchable(),
-                TextColumn::make('category')->label('Kategori')->badge(),
+                TextColumn::make('title_id')->label('Nama Proyek')->searchable()->sortable(),
+                TextColumn::make('client')->label('Owner')->searchable(),
+                TextColumn::make('location')->label('Lokasi')->limit(30),
+                TextColumn::make('start_date')->label('Pelaksanaan')->date('M Y')->sortable(),
                 IconColumn::make('featured')->label('Unggulan')->boolean(),
-                TextColumn::make('start_date')->label('Mulai')->date('d M Y')->sortable(),
             ])
             ->filters([
-                SelectFilter::make('category')->options([
-                    'civil' => 'Pekerjaan Sipil',
-                    'construction' => 'Konstruksi',
-                    'equipment' => 'Alat Berat',
-                ]),
+                Filter::make('date_range')
+                    ->label('Range Tanggal')
+                    ->schema([
+                        DatePicker::make('from')->label('Dari')->displayFormat('M Y'),
+                        DatePicker::make('until')->label('Sampai')->displayFormat('M Y'),
+                    ])
+                    ->query(function (Builder $query, array $data): Builder {
+                        return $query
+                            ->when($data['from'] ?? null,
+                                fn (Builder $q, $date) => $q->whereDate('start_date', '>=', $date))
+                            ->when($data['until'] ?? null,
+                                fn (Builder $q, $date) => $q->whereDate('start_date', '<=', $date));
+                    }),
             ])
+            ->defaultSort('start_date', 'desc')
             ->recordActions([
                 EditAction::make(),
             ])

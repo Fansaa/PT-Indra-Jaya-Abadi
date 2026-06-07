@@ -1,6 +1,7 @@
 <?php
 namespace App\Models;
 use App\Models\Concerns\HasLocalizedFields;
+use App\Observers\ProjectObserver;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Str;
@@ -12,6 +13,7 @@ class Project extends Model {
         'start_date' => 'date', 'end_date' => 'date'];
 
     protected static function booted(): void {
+        static::observe(ProjectObserver::class);
         static::saving(function (Project $p) {
             if (empty($p->slug)) $p->slug = Str::slug($p->title_id).'-'.Str::random(5);
         });

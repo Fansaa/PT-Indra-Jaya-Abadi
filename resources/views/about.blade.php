@@ -93,8 +93,6 @@
                     'Piping Installation',
                     'Thermal Insulation',
                     'Painting and Sand Blasting',
-                    'Welding (Long Sim, MPH)',
-                    'Electrostatic Precipitator (ESP)',
                 ]],
                 ['Heavy Equipment', 'alat-berat.jpg', [
                     'Excavator','Breaker','Loader',
@@ -192,21 +190,26 @@
     <div class="max-w-7xl mx-auto px-5">
         <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.legality') }}</p>
         <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 items-stretch">
             @foreach([
-                ['Akta Pendirian','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
-                ['SIUP Menengah','Surat Izin Usaha Perdagangan','SIUP-Menengah.jpg'],
-                ['TDP','Tanda Daftar Perusahaan','TDP-PT.-Indra-Jaya-Abadi.jpg'],
-                ['SBU','Sertifikat Badan Usaha','SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
+                ['Akta Pendirian PT. Indra Jaya Abadi','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
+                ['Akta Berita Acara Rapat','28 Agustus 2014 — Notaris JONIFA, SH','Akta-PT.jpg'],
+                ['Akta Pernyataan Keputusan Rapat','No. 22 — 15 Januari 2017','Akta-Perubahan.jpg'],
+                ['Sertifikat Badan Usaha Jasa Pelaksana Konstruksi','No. 0183549 — LPJK Provinsi Banten','SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
+                ['Ijin Usaha Jasa Konstruksi Nasional','No. 1-3604-000462-2-00037','SBU-PT.-Indra-Jaya-Abadi-2.jpg'],
+                ['Surat Izin Usaha Perdagangan (SIUP) Menengah','No. 503/000020/30-01-DPMPTSP','SIUP-Menengah.jpg'],
+                ['Tanda Daftar Perusahaan Perseroan Terbatas','No. TDP 300114201800','TDP-PT.-Indra-Jaya-Abadi.jpg'],
             ] as [$name, $desc, $img])
-                <div class="reveal group">
-                    <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-                        <div class="relative h-52 bg-slate-100 overflow-hidden cursor-pointer">
+                <div class="reveal group h-full">
+                    <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col h-full">
+                        <div class="relative h-52 bg-slate-100 overflow-hidden cursor-pointer flex-shrink-0"
+                             onclick="openLightbox('{{ asset('images/'.$img) }}', '{{ $name }}')">
                             <img src="{{ asset('images/'.$img) }}" alt="{{ $name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition"></div>
                         </div>
-                        <div class="p-4">
-                            <div class="text-ink font-bold">{{ $name }}</div>
-                            <div class="text-muted text-sm mt-1">{{ $desc }}</div>
+                        <div class="p-4 flex flex-col flex-1">
+                            <div class="text-ink font-bold text-sm leading-snug flex-1">{{ $name }}</div>
+                            <div class="text-muted text-xs mt-2">{{ $desc }}</div>
                         </div>
                     </div>
                 </div>
@@ -216,3 +219,48 @@
 </section>
 
 @endsection
+
+@push('modals')
+<style>
+#lightbox { transition: opacity 0.25s ease; }
+#lightbox-card { transition: transform 0.25s cubic-bezier(0.34,1.56,0.64,1), opacity 0.25s ease; }
+#lightbox.entering { opacity: 0; }
+#lightbox.entering #lightbox-card { transform: scale(0.85); opacity: 0; }
+</style>
+
+<div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/30 p-4" onclick="closeLightbox()">
+    <div id="lightbox-card" class="relative bg-white rounded-xl shadow-2xl w-80 overflow-hidden" onclick="event.stopPropagation()">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-slate-100">
+            <p id="lightbox-caption" class="text-ink font-bold text-xs leading-snug pr-2"></p>
+            <button onclick="closeLightbox()" class="text-muted hover:text-ink text-xl leading-none flex-shrink-0">&times;</button>
+        </div>
+        <div class="p-3 bg-slate-50">
+            <img id="lightbox-img" src="" alt="" class="w-full rounded" style="display:block;">
+        </div>
+    </div>
+</div>
+<script>
+function openLightbox(src, caption) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox-caption').textContent = caption;
+    const lb = document.getElementById('lightbox');
+    lb.classList.remove('hidden');
+    lb.classList.add('flex', 'entering');
+    document.body.style.overflow = 'hidden';
+    document.querySelector('main').style.filter = 'blur(4px)';
+    document.querySelector('main').style.transition = 'filter 0.25s ease';
+    requestAnimationFrame(() => requestAnimationFrame(() => lb.classList.remove('entering')));
+}
+function closeLightbox() {
+    const lb = document.getElementById('lightbox');
+    lb.classList.add('entering');
+    document.querySelector('main').style.filter = '';
+    setTimeout(() => {
+        lb.classList.add('hidden');
+        lb.classList.remove('flex', 'entering');
+        document.body.style.overflow = '';
+    }, 250);
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+</script>
+@endpush
