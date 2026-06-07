@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Tentang Kami — '.setting('company_name'))
+@section('title', __('messages.sections.about').' — '.setting('company_name'))
 @section('meta', 'PT Indra Jaya Abadi adalah perusahaan kontraktor pekerjaan sipil, alat berat, dan konstruksi berpengalaman sejak 2006.')
 @section('content')
 
@@ -102,11 +102,11 @@
                     'Repair & Maintenance Work of Paint Equipment',
                     'Retubing Work of Heat Exchanger',
                 ]],
-                ['Building', 'img1.jpg', [
-                    'Pondasi','Wall & Roof',
+                ['Building', 'about-header.jpg', [
+                    __('messages.about_page.building_foundation'),'Wall & Roof',
                     'Interior & Exterior','Architectural',
-                    'Modifikasi / Renovasi Bangunan',
-                    'Demolisting','Rancang Bangun',
+                    __('messages.about_page.building_renovation'),
+                    __('messages.about_page.building_demolition'),__('messages.about_page.building_design_build'),
                 ]],
                 ['General Facilities', '20140606_094835.jpg', [
                     'Landscape',
@@ -138,7 +138,7 @@
 <section class="bg-surface py-16">
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid md:grid-cols-2 gap-10 items-center">
-            <img src="{{ asset('images/Pekerjaan-saluran-water-discharge.jpg') }}" class="rounded-xl w-full h-64 object-cover" alt="">
+            <img src="{{ asset('images/sipil-struktur.jpg') }}" class="rounded-xl w-full h-64 object-cover" alt="">
             <div>
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.civil_struct_label') }}</p>
                 <h2 class="text-ink text-2xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
@@ -167,9 +167,9 @@
         <h3 class="text-white text-2xl font-black text-center mb-8">{{ __('messages.about_page.partnership_title') }}</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             @foreach([
-                ['PT PLN (Persero)','Perusahaan Listrik Negara'],
-                ['PT Krakatau Steel','Industri Baja Nasional'],
-                ['Indonesia Power','Pembangkit Listrik'],
+                ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
+                ['PT Krakatau Steel', __('messages.about_page.client_steel_type')],
+                ['Indonesia Power', __('messages.about_page.client_power_type')],
                 ['PT Lestari Banten Energi','Coal Fired Power Plant'],
                 ['But. Beijing Power Electrical Company','International Partnership'],
                 ['The Second Construction Engineering Bireu','Construction Partner'],

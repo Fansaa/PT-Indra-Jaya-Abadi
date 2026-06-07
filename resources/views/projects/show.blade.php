@@ -9,13 +9,13 @@
         </a>
         <div class="flex flex-wrap gap-4 text-sm text-muted mb-8 p-4 bg-surface rounded-lg">
             @if($project->client)
-                <span><strong class="text-ink">Owner:</strong> {{ $project->client }}</span>
+                <span><strong class="text-ink">{{ __('messages.projects.owner') }}:</strong> {{ $project->client }}</span>
             @endif
             @if($project->location)
-                <span><strong class="text-ink">Lokasi:</strong> {{ $project->location }}</span>
+                <span><strong class="text-ink">{{ __('messages.projects.location') }}:</strong> {{ $project->location }}</span>
             @endif
             @if($project->start_date)
-                <span><strong class="text-ink">Pelaksanaan:</strong> {{ $project->start_date->locale(app()->getLocale())->translatedFormat('F Y') }}</span>
+                <span><strong class="text-ink">{{ __('messages.projects.period') }}:</strong> {{ $project->start_date->locale(app()->getLocale())->translatedFormat('F Y') }}</span>
             @endif
         </div>
         @if($project->localized('description'))

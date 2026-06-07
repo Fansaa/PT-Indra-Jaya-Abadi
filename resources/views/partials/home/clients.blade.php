@@ -4,9 +4,9 @@
         <h3 class="text-white text-4xl md:text-5xl font-black text-center mb-14">{{ __('messages.clients_section.title') }}</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             @foreach([
-                ['PT PLN (Persero)','Perusahaan Listrik Negara'],
-                ['PT Krakatau Steel','Industri Baja Nasional'],
-                ['Indonesia Power','Pembangkit Listrik'],
+                ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
+                ['PT Krakatau Steel', __('messages.about_page.client_steel_type')],
+                ['Indonesia Power', __('messages.about_page.client_power_type')],
                 ['PT Lestari Banten Energi','Coal Fired Power Plant'],
             ] as [$name, $type])
                 <div class="bg-navy/50 border border-white/10 rounded-2xl p-8 text-center hover:border-primary/50 transition-colors">

@@ -27,7 +27,7 @@
                     </div>
                 </div>
             @empty
-                <div class="col-span-4 text-center text-muted py-20">Belum ada foto.</div>
+                <div class="col-span-4 text-center text-muted py-20">{{ __('messages.pages.gallery_empty') }}</div>
             @endforelse
         </div>
 
