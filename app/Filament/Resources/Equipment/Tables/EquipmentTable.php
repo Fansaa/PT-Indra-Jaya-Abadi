@@ -5,7 +5,6 @@ namespace App\Filament\Resources\Equipment\Tables;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
-use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 
@@ -15,20 +14,16 @@ class EquipmentTable
     {
         return $table
             ->columns([
+                TextColumn::make('image')
+                    ->label('Foto')
+                    ->html()
+                    ->formatStateUsing(fn ($record) => '<img src="'.e($record->image_url).'" style="width:64px;height:64px;object-fit:cover;border-radius:6px;">'),
                 TextColumn::make('name_id')->label('Nama')->searchable()->sortable(),
-                TextColumn::make('type')->label('Tipe'),
-                IconColumn::make('available')->label('Tersedia')->boolean(),
             ])
-            ->filters([
-                //
-            ])
-            ->recordActions([
-                EditAction::make(),
-            ])
+            ->filters([])
+            ->recordActions([EditAction::make()])
             ->toolbarActions([
-                BulkActionGroup::make([
-                    DeleteBulkAction::make(),
-                ]),
+                BulkActionGroup::make([DeleteBulkAction::make()]),
             ]);
     }
 }

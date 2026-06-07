@@ -6,7 +6,6 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\DatePicker;
-use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\Filter;
 use Filament\Tables\Table;
@@ -18,11 +17,22 @@ class ProjectsTable
     {
         return $table
             ->columns([
-                TextColumn::make('title_id')->label('Nama Proyek')->searchable()->sortable(),
+                TextColumn::make('images')
+                    ->label('Foto')
+                    ->html()
+                    ->getStateUsing(fn ($record) => collect($record->images)->first() ?? '_')
+                    ->formatStateUsing(function ($record) {
+                        $first = collect($record->images)->first();
+                        if (!$first) return '<img src="'.e(asset('images/alat-berat.jpg')).'" style="width:64px;height:64px;object-fit:cover;border-radius:6px;">';
+                        $url = str_starts_with($first, 'images/')
+                            ? asset($first)
+                            : asset('storage/' . $first);
+                        return '<img src="'.e($url).'" style="width:64px;height:64px;object-fit:cover;border-radius:6px;">';
+                    }),
+                TextColumn::make('title_id')->label('Nama Proyek')->searchable()->sortable()->wrap(),
                 TextColumn::make('client')->label('Owner')->searchable(),
                 TextColumn::make('location')->label('Lokasi')->limit(30),
                 TextColumn::make('start_date')->label('Pelaksanaan')->date('M Y')->sortable(),
-                IconColumn::make('featured')->label('Unggulan')->boolean(),
             ])
             ->filters([
                 Filter::make('date_range')

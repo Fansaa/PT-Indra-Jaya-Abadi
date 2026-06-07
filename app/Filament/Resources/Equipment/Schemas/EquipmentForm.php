@@ -3,11 +3,11 @@
 namespace App\Filament\Resources\Equipment\Schemas;
 
 use Filament\Forms\Components\FileUpload;
-use Filament\Forms\Components\KeyValue;
+use Filament\Forms\Components\Placeholder;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Schema;
+use Illuminate\Support\HtmlString;
 
 class EquipmentForm
 {
@@ -17,12 +17,25 @@ class EquipmentForm
             ->components([
                 TextInput::make('name_id')->label('Nama (ID)')->required(),
                 TextInput::make('name_en')->label('Name (EN)'),
-                TextInput::make('type')->label('Tipe'),
                 Textarea::make('description_id')->label('Deskripsi (ID)')->rows(3),
                 Textarea::make('description_en')->label('Description (EN)')->rows(3),
-                KeyValue::make('specs')->label('Spesifikasi'),
-                FileUpload::make('image')->label('Foto')->image()->directory('equipment'),
-                Toggle::make('available')->label('Tersedia')->default(true),
+                Placeholder::make('current_image_preview')
+                    ->label('Foto Saat Ini')
+                    ->content(fn ($record) => $record
+                        ? new HtmlString('<img src="'.$record->image_url.'" class="max-h-40 rounded-lg">')
+                        : '-'
+                    )
+                    ->hiddenOn('create'),
+                FileUpload::make('image')
+                    ->label('Ganti Foto / Upload Foto Baru')
+                    ->image()
+                    ->imagePreviewHeight('150')
+                    ->disk('public_images')
+                    ->directory('images')
+                    ->visibility('public')
+                    ->fetchFileInformation(false)
+                    ->afterStateHydrated(fn ($component, $record) => ($record?->exists) ? $component->state(null) : null)
+                    ->dehydrated(fn ($state) => filled($state)),
             ]);
     }
 }

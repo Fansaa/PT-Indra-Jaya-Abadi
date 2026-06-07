@@ -24,17 +24,24 @@ class ProjectObserver
                 continue;
             }
 
-            $fullPath = Storage::disk('public')->path($path);
+            // New uploads: images/projects/* → public_images disk
+            // Old uploads: projects/* → public disk
+            $disk = str_starts_with($path, 'images/')
+                ? Storage::disk('public_images')
+                : Storage::disk('public');
+
+            $fullPath = $disk->path($path);
+
             if (!file_exists($fullPath)) {
                 $converted[] = $path;
                 continue;
             }
 
             $webpPath = preg_replace('/\.[^.]+$/', '.webp', $path);
-            $webpFullPath = Storage::disk('public')->path($webpPath);
+            $webpFullPath = $disk->path($webpPath);
 
             $manager->read($fullPath)->toWebp(85)->save($webpFullPath);
-            Storage::disk('public')->delete($path);
+            $disk->delete($path);
 
             $converted[] = $webpPath;
             $changed = true;

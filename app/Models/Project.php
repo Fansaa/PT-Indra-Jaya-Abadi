@@ -19,5 +19,14 @@ class Project extends Model {
         });
     }
     public function scopeFeatured($q) { return $q->where('featured', true); }
+
+    public function getFirstImageUrlAttribute(): string
+    {
+        $first = collect($this->images)->first();
+        if (!$first) return asset('images/alat-berat.jpg');
+        return str_starts_with($first, 'images/')
+            ? asset($first)
+            : asset('storage/' . $first);
+    }
     public function getRouteKeyName(): string { return 'slug'; }
 }

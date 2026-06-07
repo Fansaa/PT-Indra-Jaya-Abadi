@@ -9,10 +9,10 @@
                 @php
                     $basename = pathinfo($photo->image, PATHINFO_FILENAME);
                     $thumb = 'images/thumbs/' . $basename . '.webp';
-                    $thumbSrc = file_exists(public_path($thumb)) ? asset($thumb) : asset($photo->image);
+                    $thumbSrc = file_exists(public_path($thumb)) ? asset($thumb) : $photo->image_url;
                 @endphp
                 <div class="reveal group cursor-pointer"
-                     data-src="{{ asset($photo->image) }}"
+                     data-src="{{ $photo->image_url }}"
                      data-date="{{ $photo->created_at->locale(app()->getLocale())->translatedFormat('F Y') }}"
                      onclick="openGalleryLightbox(this.dataset.src, this.dataset.date)">
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow">

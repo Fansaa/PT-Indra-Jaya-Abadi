@@ -13,7 +13,7 @@
             <div class="grid grid-cols-2 gap-4">
                 <img src="{{ asset('images/IMG-20130514-00323_n.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="Project">
                 <img src="{{ asset('images/20150420_095922.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="Project">
-                <img src="{{ asset('images/20170729_112440-1024x768.jpg') }}" class="rounded-xl w-full h-56 object-cover col-span-2" alt="Project">
+                <img src="{{ asset('images/header1.jpg') }}" class="rounded-xl w-full h-56 object-cover col-span-2" alt="Project">
             </div>
         </div>
     </div>

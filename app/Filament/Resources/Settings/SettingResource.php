@@ -9,6 +9,7 @@ use App\Filament\Resources\Settings\Schemas\SettingForm;
 use App\Filament\Resources\Settings\Tables\SettingsTable;
 use App\Models\Setting;
 use BackedEnum;
+use Filament\Facades\Filament;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -28,6 +29,11 @@ class SettingResource extends Resource
     public static function table(Table $table): Table
     {
         return SettingsTable::configure($table);
+    }
+
+    public static function canViewAny(): bool
+    {
+        return Filament::auth()->user()?->isSuperAdmin() ?? false;
     }
 
     public static function getRelations(): array

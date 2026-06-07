@@ -9,6 +9,7 @@ use App\Filament\Resources\Certifications\Schemas\CertificationForm;
 use App\Filament\Resources\Certifications\Tables\CertificationsTable;
 use App\Models\Certification;
 use BackedEnum;
+use Filament\Facades\Filament;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -28,6 +29,11 @@ class CertificationResource extends Resource
     public static function table(Table $table): Table
     {
         return CertificationsTable::configure($table);
+    }
+
+    public static function canViewAny(): bool
+    {
+        return Filament::auth()->user()?->isSuperAdmin() ?? false;
     }
 
     public static function getRelations(): array

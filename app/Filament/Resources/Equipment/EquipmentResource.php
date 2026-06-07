@@ -9,6 +9,7 @@ use App\Filament\Resources\Equipment\Schemas\EquipmentForm;
 use App\Filament\Resources\Equipment\Tables\EquipmentTable;
 use App\Models\Equipment;
 use BackedEnum;
+use Filament\Facades\Filament;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -28,6 +29,11 @@ class EquipmentResource extends Resource
     public static function table(Table $table): Table
     {
         return EquipmentTable::configure($table);
+    }
+
+    public static function canViewAny(): bool
+    {
+        return Filament::auth()->user()?->isSuperAdmin() ?? false;
     }
 
     public static function getRelations(): array

@@ -4,9 +4,10 @@ namespace App\Filament\Resources\Projects\Schemas;
 
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\FileUpload;
+use Filament\Forms\Components\Placeholder;
 use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Schema;
+use Illuminate\Support\HtmlString;
 
 class ProjectForm
 {
@@ -23,15 +24,33 @@ class ProjectForm
                     ->format('Y-m-d')
                     ->closeOnDateSelection()
                     ->placeholder('Kosongkan jika tidak ada'),
-                Toggle::make('featured')->label('Unggulan'),
+                Placeholder::make('current_images_preview')
+                    ->label('Foto Saat Ini')
+                    ->content(function ($record) {
+                        if (!$record || empty($record->images)) return new HtmlString('<span class="text-gray-400">Belum ada foto</span>');
+                        $imgs = collect($record->images)
+                            ->map(function ($p) {
+                                $url = str_starts_with($p, 'images/') ? asset($p) : asset('storage/'.$p);
+                                return '<img src="'.e($url).'" class="h-28 w-32 object-cover rounded-lg">';
+                            })
+                            ->join('');
+                        return new HtmlString('<div class="flex flex-wrap gap-2">'.$imgs.'</div>');
+                    })
+                    ->hiddenOn('create'),
                 FileUpload::make('images')
-                    ->label('Foto Proyek')
+                    ->label('Upload Foto Baru (menggantikan foto lama)')
                     ->multiple()
                     ->image()
-                    ->disk('public')
-                    ->directory('projects')
+                    ->imagePreviewHeight('120')
+                    ->reorderable()
+                    ->disk('public_images')
+                    ->directory('images/projects')
+                    ->visibility('public')
+                    ->fetchFileInformation(false)
+                    ->afterStateHydrated(fn ($component, $record) => ($record?->exists) ? $component->state([]) : null)
+                    ->dehydrated(fn ($state) => filled($state))
                     ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/gif'])
-                    ->helperText('Gambar akan otomatis dikonversi ke WebP'),
+                    ->helperText('Upload menggantikan semua foto lama. Biarkan kosong untuk tidak mengubah foto.'),
             ]);
     }
 }
