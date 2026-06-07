@@ -22,7 +22,7 @@
             <p class="text-ink leading-relaxed mb-8 text-base">{{ $project->localized('description') }}</p>
         @endif
         @if(!empty($project->images))
-            <div class="grid md:grid-cols-2 gap-4">
+            <div class="flex flex-col gap-4">
                 @foreach($project->images as $img)
                     <img src="{{ $project->resolveImageUrl($img) }}" class="rounded-lg w-full" alt="">
                 @endforeach

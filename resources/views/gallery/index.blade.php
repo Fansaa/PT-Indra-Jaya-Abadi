@@ -65,14 +65,14 @@
 #gallery-lightbox.entering { opacity: 0; }
 #gallery-lightbox.entering #gallery-lightbox-card { transform: scale(0.85); opacity: 0; }
 </style>
-<div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/30 p-4" onclick="closeGalleryLightbox()">
-    <div id="gallery-lightbox-card" class="relative bg-white rounded-xl shadow-2xl w-80 overflow-hidden" onclick="event.stopPropagation()">
-        <div class="flex items-center justify-between px-4 py-3 border-b border-slate-100">
+<div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4" onclick="closeGalleryLightbox()">
+    <div id="gallery-lightbox-card" class="relative bg-white rounded-xl shadow-2xl w-full max-w-2xl overflow-hidden flex flex-col" style="max-height:90vh" onclick="event.stopPropagation()">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-slate-100 flex-shrink-0">
             <p id="gallery-lb-date" class="text-muted text-xs"></p>
             <button onclick="closeGalleryLightbox()" class="text-muted hover:text-ink text-xl leading-none flex-shrink-0">&times;</button>
         </div>
-        <div class="p-3 bg-slate-50">
-            <img id="gallery-lb-img" src="" alt="" class="w-full rounded" style="display:block;">
+        <div class="p-3 bg-slate-50 overflow-hidden flex items-center justify-center">
+            <img id="gallery-lb-img" src="" alt="" class="rounded" style="display:block;max-width:100%;max-height:calc(90vh - 56px);object-fit:contain;">
         </div>
     </div>
 </div>
