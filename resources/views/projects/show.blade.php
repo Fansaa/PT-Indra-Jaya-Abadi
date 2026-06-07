@@ -24,7 +24,7 @@
         @if(!empty($project->images))
             <div class="grid md:grid-cols-2 gap-4">
                 @foreach($project->images as $img)
-                    <img src="{{ asset('storage/'.$img) }}" class="rounded-lg w-full" alt="">
+                    <img src="{{ $project->resolveImageUrl($img) }}" class="rounded-lg w-full" alt="">
                 @endforeach
             </div>
         @endif

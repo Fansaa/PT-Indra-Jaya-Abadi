@@ -16,9 +16,9 @@ class EquipmentForm
         return $schema
             ->components([
                 TextInput::make('name_id')->label('Nama (ID)')->required(),
-                TextInput::make('name_en')->label('Name (EN)'),
-                Textarea::make('description_id')->label('Deskripsi (ID)')->rows(3),
-                Textarea::make('description_en')->label('Description (EN)')->rows(3),
+                TextInput::make('name_en')->label('Name (EN)')->required(),
+                Textarea::make('description_id')->label('Deskripsi (ID)')->rows(3)->required(),
+                Textarea::make('description_en')->label('Description (EN)')->rows(3)->required(),
                 Placeholder::make('current_image_preview')
                     ->label('Foto Saat Ini')
                     ->content(fn ($record) => $record
@@ -35,7 +35,8 @@ class EquipmentForm
                     ->visibility('public')
                     ->fetchFileInformation(false)
                     ->afterStateHydrated(fn ($component, $record) => ($record?->exists) ? $component->state(null) : null)
-                    ->dehydrated(fn ($state) => filled($state)),
+                    ->dehydrated(fn ($state) => filled($state))
+                    ->required(fn ($livewire) => $livewire instanceof \Filament\Resources\Pages\CreateRecord),
             ]);
     }
 }

@@ -11,6 +11,8 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class StatsWidget extends StatsOverviewWidget
 {
+    protected int|string|array $columnSpan = 'full';
+    protected int|array|null $columns = 4;
     protected function getStats(): array
     {
         $unreadContacts = Contact::whereNull('read_at')->count();

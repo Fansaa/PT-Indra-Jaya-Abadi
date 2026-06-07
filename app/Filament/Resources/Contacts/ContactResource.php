@@ -40,7 +40,7 @@ class ContactResource extends Resource
 
     public static function canViewAny(): bool
     {
-        return Filament::auth()->user()?->isSuperAdmin() ?? false;
+        return Filament::auth()->user()?->isAdmin() ?? false;
     }
 
     public static function canCreate(): bool

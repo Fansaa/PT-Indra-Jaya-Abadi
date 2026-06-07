@@ -3,9 +3,21 @@ namespace App\Models;
 use App\Models\Concerns\HasLocalizedFields;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Storage;
+use Spatie\Activitylog\Support\LogOptions;
+use Spatie\Activitylog\Models\Concerns\LogsActivity;
 
 class Equipment extends Model {
-    use HasLocalizedFields;
+    use HasLocalizedFields, LogsActivity;
+
+    public function getActivitylogOptions(): LogOptions
+    {
+        return LogOptions::defaults()
+            ->logAll()
+            ->logExcept(['id', 'created_at', 'updated_at'])
+            ->logOnlyDirty()
+            ->dontLogEmptyChanges()
+            ->useLogName('equipment');
+    }
     protected $table = 'equipment';
     protected $guarded = [];
     protected $casts = ['specs' => 'array', 'available' => 'boolean'];

@@ -16,14 +16,14 @@ class ProjectForm
         return $schema
             ->components([
                 TextInput::make('title_id')->label('Nama Proyek')->required(),
-                TextInput::make('client')->label('Owner'),
-                TextInput::make('location')->label('Lokasi Proyek'),
+                TextInput::make('client')->label('Owner')->required(),
+                TextInput::make('location')->label('Lokasi Proyek')->required(),
                 DatePicker::make('start_date')
                     ->label('Bulan & Tahun Pelaksanaan')
                     ->displayFormat('F Y')
                     ->format('Y-m-d')
                     ->closeOnDateSelection()
-                    ->placeholder('Kosongkan jika tidak ada'),
+                    ->required(),
                 Placeholder::make('current_images_preview')
                     ->label('Foto Saat Ini')
                     ->content(function ($record) {
@@ -50,6 +50,7 @@ class ProjectForm
                     ->afterStateHydrated(fn ($component, $record) => ($record?->exists) ? $component->state([]) : null)
                     ->dehydrated(fn ($state) => filled($state))
                     ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/gif'])
+                    ->required(fn ($livewire) => $livewire instanceof \Filament\Resources\Pages\CreateRecord)
                     ->helperText('Upload menggantikan semua foto lama. Biarkan kosong untuk tidak mengubah foto.'),
             ]);
     }

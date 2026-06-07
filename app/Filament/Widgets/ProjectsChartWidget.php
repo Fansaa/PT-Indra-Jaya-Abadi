@@ -7,6 +7,8 @@ use Filament\Widgets\ChartWidget;
 
 class ProjectsChartWidget extends ChartWidget
 {
+    protected int|string|array $columnSpan = 'full';
+    protected ?string $maxHeight = '250px';
     protected ?string $heading = 'Proyek per Tahun';
 
     protected function getData(): array
