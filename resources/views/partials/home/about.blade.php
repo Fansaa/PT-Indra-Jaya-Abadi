@@ -11,7 +11,9 @@
                 </a>
             </div>
             <div class="reveal-right flex items-center justify-center">
-                <img src="{{ asset('images/logo.png') }}" class="w-full max-w-md drop-shadow-xl" alt="{{ setting('company_name') }}">
+                <div class="bg-ink rounded-2xl p-12 shadow-2xl flex items-center justify-center w-full max-w-md">
+                    <img src="{{ asset('images/logo.png') }}" class="w-full" alt="{{ setting('company_name') }}">
+                </div>
             </div>
         </div>
     </div>
