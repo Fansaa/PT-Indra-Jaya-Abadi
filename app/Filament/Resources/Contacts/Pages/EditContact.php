@@ -10,6 +10,13 @@ class EditContact extends EditRecord
 {
     protected static string $resource = ContactResource::class;
 
+    protected function beforeFill(): void
+    {
+        if ($this->getRecord()->read_at === null) {
+            $this->getRecord()->update(['read_at' => now()]);
+        }
+    }
+
     protected function getHeaderActions(): array
     {
         return [
