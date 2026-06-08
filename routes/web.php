@@ -15,4 +15,5 @@ Route::get('/projects', [ProjectController::class, 'index'])->name('projects.ind
 Route::get('/projects/{project}', [ProjectController::class, 'show'])->name('projects.show');
 Route::get('/gallery', [GalleryController::class, 'index'])->name('gallery.index');
 Route::get('/equipment', [EquipmentController::class, 'index'])->name('equipment.index');
+Route::get('/contact', fn() => redirect('/#contact'))->name('contact');
 Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
