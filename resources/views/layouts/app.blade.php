@@ -14,7 +14,7 @@
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:title" content="@yield('title', setting('company_name'))">
     <meta property="og:description" content="@yield('meta', setting('tagline'))">
-    <meta property="og:image" content="@yield('og_image', asset('images/header1.jpg'))">
+    <meta property="og:image" content="@yield('og_image', asset('images/og-image.jpg'))">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
@@ -22,7 +22,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="@yield('title', setting('company_name'))">
     <meta name="twitter:description" content="@yield('meta', setting('tagline'))">
-    <meta name="twitter:image" content="@yield('og_image', asset('images/header1.jpg'))">
+    <meta name="twitter:image" content="@yield('og_image', asset('images/og-image.jpg'))">
 
     {{-- hreflang bilingual --}}
     <link rel="alternate" hreflang="id" href="{{ url()->current() }}">
@@ -37,7 +37,7 @@
         'description' => setting('tagline'),
         'url'         => config('app.url'),
         'logo'        => asset('images/logo.png'),
-        'image'       => asset('images/header1.jpg'),
+        'image'       => asset('images/og-image.jpg'),
         'telephone'   => setting('phone'),
         'email'       => setting('email'),
         'address'     => [
