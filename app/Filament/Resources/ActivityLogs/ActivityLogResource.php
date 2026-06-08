@@ -28,10 +28,9 @@ class ActivityLogResource extends Resource
         return Filament::auth()->user()?->isSuperAdmin() ?? false;
     }
 
-    public static function canCreate(): bool
-    {
-        return false;
-    }
+    public static function canCreate(): bool { return false; }
+    public static function canEdit($record): bool { return false; }
+    public static function canDelete($record): bool { return false; }
 
     public static function form(Schema $schema): Schema
     {

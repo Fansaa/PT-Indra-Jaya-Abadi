@@ -49,7 +49,8 @@ class ProjectForm
                     ->fetchFileInformation(false)
                     ->afterStateHydrated(fn ($component, $record) => ($record?->exists) ? $component->state([]) : null)
                     ->dehydrated(fn ($state) => filled($state))
-                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/gif'])
+                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp'])
+                    ->maxSize(5120)
                     ->required(fn ($livewire) => $livewire instanceof \Filament\Resources\Pages\CreateRecord)
                     ->helperText('Upload menggantikan semua foto lama. Biarkan kosong untuk tidak mengubah foto.'),
             ]);

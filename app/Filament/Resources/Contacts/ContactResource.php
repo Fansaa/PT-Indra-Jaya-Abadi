@@ -43,10 +43,9 @@ class ContactResource extends Resource
         return Filament::auth()->user()?->isAdmin() ?? false;
     }
 
-    public static function canCreate(): bool
-    {
-        return false;
-    }
+    public static function canCreate(): bool { return false; }
+    public static function canEdit($record): bool { return false; }
+    public static function canDelete($record): bool { return false; }
 
     public static function getPages(): array
     {

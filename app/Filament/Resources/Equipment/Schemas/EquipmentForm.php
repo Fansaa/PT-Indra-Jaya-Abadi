@@ -22,7 +22,7 @@ class EquipmentForm
                 Placeholder::make('current_image_preview')
                     ->label('Foto Saat Ini')
                     ->content(fn ($record) => $record
-                        ? new HtmlString('<img src="'.$record->image_url.'" class="max-h-40 rounded-lg">')
+                        ? new HtmlString('<img src="'.e($record->image_url).'" class="max-h-40 rounded-lg">')
                         : '-'
                     )
                     ->hiddenOn('create'),

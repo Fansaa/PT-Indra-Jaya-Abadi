@@ -17,8 +17,10 @@ class CertificationForm
                 TextInput::make('number')->label('Nomor'),
                 TextInput::make('issued_by')->label('Dikeluarkan Oleh'),
                 DatePicker::make('issued_date')->label('Tanggal Terbit'),
-                FileUpload::make('logo_image')->label('Logo')->image()->directory('certifications'),
-                FileUpload::make('file')->label('File Dokumen')->directory('certifications'),
+                FileUpload::make('logo_image')->label('Logo')->image()->directory('certifications')
+                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp'])->maxSize(2048),
+                FileUpload::make('file')->label('File Dokumen')->directory('certifications')
+                    ->acceptedFileTypes(['application/pdf', 'image/jpeg', 'image/png'])->maxSize(10240),
             ]);
     }
 }

@@ -18,7 +18,11 @@
                     <span class="js-email" data-u="{{ $ep[0] ?? '' }}" data-d="{{ $ep[1] ?? '' }}">{{ $ep[0] ?? '' }} [at] {{ $ep[1] ?? '' }}</span>
                 </div>
             </div>
-            @php $mapsUrl = str_starts_with(setting('maps_embed',''), 'https://') ? setting('maps_embed') : ''; @endphp
+            @php
+                $mapsRaw = setting('maps_embed', '');
+                $mapsHost = parse_url($mapsRaw, PHP_URL_HOST);
+                $mapsUrl = ($mapsHost === 'www.google.com') ? $mapsRaw : '';
+            @endphp
             <iframe src="{{ $mapsUrl }}" title="Lokasi PT Indra Jaya Abadi" class="w-full h-72 rounded-xl border-0" loading="lazy"></iframe>
         </div>
         @include('partials.home.contact-form')

@@ -17,7 +17,7 @@ class GalleryPhotoForm
                 Placeholder::make('current_image')
                     ->label('Foto Saat Ini')
                     ->content(fn ($record) => $record
-                        ? new HtmlString('<img src="'.$record->image_url.'" class="max-h-48 rounded-lg">')
+                        ? new HtmlString('<img src="'.e($record->image_url).'" class="max-h-48 rounded-lg">')
                         : '-'
                     )
                     ->hiddenOn('create'),

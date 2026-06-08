@@ -29,10 +29,14 @@ class Equipment extends Model {
 
     public function getImageUrlAttribute(): string
     {
-        if (!$this->image) return asset('images/alat-berat.jpg');
-        if (str_starts_with($this->image, 'images/') || str_starts_with($this->image, 'http')) {
-            return asset($this->image);
+        $image = $this->image ?? '';
+        if (!$image) return asset('images/alat-berat.jpg');
+        if (str_starts_with($image, 'javascript:') || str_starts_with($image, 'data:')) {
+            return asset('images/alat-berat.jpg');
         }
-        return Storage::disk('public')->url($this->image);
+        if (str_starts_with($image, 'images/') || str_starts_with($image, 'http')) {
+            return asset($image);
+        }
+        return Storage::disk('public')->url($image);
     }
 }
