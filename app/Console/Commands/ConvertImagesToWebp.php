@@ -12,6 +12,15 @@ class ConvertImagesToWebp extends Command
     protected $signature = 'images:to-webp';
     protected $description = 'Convert all jpg/jpeg/png in public/images/ to WebP, update DB and blade references';
 
+    private function rglob(string $dir, string $pattern): array
+    {
+        $files = glob("$dir/$pattern") ?: [];
+        foreach (glob("$dir/*", GLOB_ONLYDIR) as $sub) {
+            $files = array_merge($files, $this->rglob($sub, $pattern));
+        }
+        return $files;
+    }
+
     public function handle(): int
     {
         ini_set('memory_limit', '512M');
@@ -85,7 +94,7 @@ class ConvertImagesToWebp extends Command
         }
 
         // Update blade file references
-        $bladeFiles = glob(resource_path('views/{**/**,**,*}.blade.php'), GLOB_BRACE);
+        $bladeFiles = $this->rglob(resource_path('views'), '*.blade.php');
         foreach ($bladeFiles as $file) {
             $content = file_get_contents($file);
             $updated = str_replace(array_keys($renamed), array_values($renamed), $content);
