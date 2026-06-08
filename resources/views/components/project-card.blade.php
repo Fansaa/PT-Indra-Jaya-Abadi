@@ -1,5 +1,5 @@
 @props(['project'])
-<a href="{{ route('projects.show', $project) }}" class="group flex flex-col bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition reveal h-full">
+<a href="{{ route('projects.show', $project) }}" class="group flex flex-col bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow reveal h-full">
     <div class="relative h-52 bg-navy flex items-center justify-center overflow-hidden flex-shrink-0">
         @if(!empty($project->images))
             <img src="{{ $project->first_image_url }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="{{ $project->localized('title') }}" loading="lazy">
