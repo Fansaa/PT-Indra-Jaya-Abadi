@@ -34,16 +34,17 @@
 <section class="bg-navy-dark py-20">
     <div class="max-w-7xl mx-auto px-5">
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.vision_mission_label') }}</p>
-        <div class="grid md:grid-cols-2 gap-8 mt-8">
+        <h2 class="reveal text-white text-3xl font-black text-center mb-10">{{ __('messages.about_page.vision_mission_label') }}</h2>
+        <div class="grid md:grid-cols-2 gap-8">
             <div class="reveal-left bg-navy/50 border border-white/10 rounded-xl p-8">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">V</div>
                 <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.vision_title') }}</h3>
                 <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.vision_text') }}</p>
             </div>
-            <div class="reveal-right bg-navy/50 border border-white/10 rounded-xl p-8">
+            <div class="reveal-right bg-navy/50 border border-white/10 rounded-xl p-8 flex flex-col items-end">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">M</div>
-                <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.mission_title') }}</h3>
-                <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.mission_text') }}</p>
+                <h3 class="text-white text-xl font-black mb-4 text-right">{{ __('messages.about_page.mission_title') }}</h3>
+                <p class="text-white/70 leading-relaxed text-right">{{ __('messages.about_page.mission_text') }}</p>
             </div>
         </div>
     </div>
@@ -141,7 +142,7 @@
             <img src="{{ asset('images/sipil-struktur.jpg') }}" class="reveal-left rounded-xl w-full h-64 object-cover" alt="">
             <div class="reveal-right">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.civil_struct_label') }}</p>
-                <h2 class="text-ink text-2xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
+                <h2 class="text-ink text-3xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
                 <ul class="space-y-2">
                     @foreach([
                         __('messages.about_page.civil_struct_item1'),
@@ -164,7 +165,7 @@
 <section class="bg-navy-dark py-16">
     <div class="max-w-7xl mx-auto px-5">
         <p class="reveal text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
-        <h3 class="reveal text-white text-2xl font-black text-center mb-8">{{ __('messages.about_page.partnership_title') }}</h3>
+        <h2 class="reveal text-white text-3xl font-black text-center mb-10">{{ __('messages.about_page.partnership_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             @foreach([
                 ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],

@@ -1,7 +1,7 @@
 <section class="relative min-h-screen flex items-center overflow-hidden">
     {{-- Background image --}}
     <div class="absolute inset-0">
-        <img src="{{ asset('images/header1.jpg') }}" alt="PT Indra Jaya Abadi" class="w-full h-full object-cover">
+        <img id="hero-bg" src="{{ asset('images/header1.jpg') }}" alt="PT Indra Jaya Abadi" class="w-full h-full object-cover scale-110">
         <div class="absolute inset-0 bg-gradient-to-r from-navy-dark/90 via-navy-dark/70 to-navy-dark/40"></div>
     </div>
 

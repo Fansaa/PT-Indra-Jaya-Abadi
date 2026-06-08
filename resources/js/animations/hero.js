@@ -1,3 +1,5 @@
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
 export function initHero(gsap) {
     // Home page hero — stagger entrance
     if (document.getElementById('hero-title')) {
@@ -7,6 +9,13 @@ export function initHero(gsap) {
           .from('#hero-desc',    { opacity: 0, y: 22, duration: 0.7  }, '-=0.5')
           .from('#hero-btns',    { opacity: 0, y: 18, duration: 0.55 }, '-=0.45')
           .from('#hero-stats .text-center', { opacity: 0, y: 18, duration: 0.5, stagger: 0.1 }, '-=0.35');
+
+        // Parallax background
+        gsap.to('#hero-bg', {
+            yPercent: 25,
+            ease: 'none',
+            scrollTrigger: { trigger: '#hero-bg', start: 'top top', end: 'bottom top', scrub: true },
+        });
     }
 
     // Inner page header — entrance on page load
