@@ -2,6 +2,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use App\Observers\GalleryPhotoObserver;
 use Illuminate\Support\Facades\Storage;
 use Spatie\Activitylog\Support\LogOptions;
 use Spatie\Activitylog\Models\Concerns\LogsActivity;
@@ -9,6 +10,10 @@ use Spatie\Activitylog\Models\Concerns\LogsActivity;
 class GalleryPhoto extends Model {
     protected $guarded = [];
     use LogsActivity;
+
+    protected static function booted(): void {
+        static::observe(GalleryPhotoObserver::class);
+    }
 
     public function getActivitylogOptions(): LogOptions
     {

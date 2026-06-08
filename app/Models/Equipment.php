@@ -1,6 +1,7 @@
 <?php
 namespace App\Models;
 use App\Models\Concerns\HasLocalizedFields;
+use App\Observers\EquipmentObserver;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Storage;
 use Spatie\Activitylog\Support\LogOptions;
@@ -8,6 +9,10 @@ use Spatie\Activitylog\Models\Concerns\LogsActivity;
 
 class Equipment extends Model {
     use HasLocalizedFields, LogsActivity;
+
+    protected static function booted(): void {
+        static::observe(EquipmentObserver::class);
+    }
 
     public function getActivitylogOptions(): LogOptions
     {
