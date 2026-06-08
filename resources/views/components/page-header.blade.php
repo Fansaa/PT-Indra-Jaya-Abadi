@@ -9,7 +9,7 @@
         @if($subtitle)
             <p id="ph-sub" class="text-white/60 text-base">{{ $subtitle }}</p>
         @endif
-        <div id="ph-breadcrumb" class="flex items-center gap-2 mt-4 text-sm text-white/40">
+        <div id="ph-breadcrumb" class="flex items-center gap-2 mt-4 text-sm text-white/60">
             <a href="{{ url('/') }}" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
             <span class="text-white/70">{{ $title }}</span>

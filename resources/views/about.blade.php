@@ -183,7 +183,7 @@
             ] as [$name, $type])
                 <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center">
                     <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
-                    <div class="text-white/40 text-xs">{{ $type }}</div>
+                    <div class="text-white/60 text-xs">{{ $type }}</div>
                 </div>
             @endforeach
         </div>

@@ -1,7 +1,10 @@
 <section class="relative min-h-screen flex items-center overflow-hidden">
     {{-- Background image --}}
     <div class="absolute inset-0">
-        <img id="hero-bg" src="{{ asset('images/header1.jpg') }}" alt="PT Indra Jaya Abadi" class="w-full h-full object-cover scale-110">
+        <picture>
+            <source srcset="{{ asset('images/header1.webp') }}" type="image/webp">
+            <img id="hero-bg" src="{{ asset('images/header1.jpg') }}" alt="PT Indra Jaya Abadi" class="w-full h-full object-cover scale-110" fetchpriority="high" width="1920" height="1074">
+        </picture>
         <div class="absolute inset-0 bg-gradient-to-r from-navy-dark/90 via-navy-dark/70 to-navy-dark/40"></div>
     </div>
 
@@ -22,7 +25,7 @@
                 @foreach(['years'=>'stat_years','projects'=>'stat_projects','clients'=>'stat_clients','services'=>'stat_services'] as $label=>$key)
                     <div class="text-center">
                         <div class="text-primary text-3xl md:text-4xl font-black counter" data-target="{{ setting($key) }}">0</div>
-                        <div class="text-white/50 text-xs mt-1 leading-tight">{{ __('messages.stats.'.$label) }}</div>
+                        <div class="text-white/70 text-xs mt-1 leading-tight">{{ __('messages.stats.'.$label) }}</div>
                     </div>
                 @endforeach
             </div>

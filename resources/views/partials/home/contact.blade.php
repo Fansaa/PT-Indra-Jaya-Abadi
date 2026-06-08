@@ -17,7 +17,7 @@
                     <span>{{ setting('email') }}</span>
                 </div>
             </div>
-            <iframe src="{{ setting('maps_embed') }}" class="w-full h-72 rounded-xl border-0" loading="lazy"></iframe>
+            <iframe src="{{ setting('maps_embed') }}" title="Lokasi PT Indra Jaya Abadi" class="w-full h-72 rounded-xl border-0" loading="lazy"></iframe>
         </div>
         @include('partials.home.contact-form')
     </div>

@@ -1,4 +1,7 @@
 @extends('layouts.app')
+@push('head')
+<link rel="preload" as="image" href="{{ asset('images/header1.webp') }}" type="image/webp">
+@endpush
 @section('content')
     @include('partials.home.hero')
     @include('partials.home.about')
