@@ -18,7 +18,7 @@
                 <a href="#services" class="bg-primary text-black px-7 py-3 rounded font-bold hover:bg-yellow-400 transition-colors">{{ __('messages.hero.cta_services') }}</a>
                 <a href="#contact" class="border border-white/40 text-white px-7 py-3 rounded hover:bg-white/10 transition-colors">{{ __('messages.hero.cta_contact') }}</a>
             </div>
-            <div id="hero-stats" class="grid grid-cols-4 gap-6 max-w-lg">
+            <div id="hero-stats" class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-lg">
                 @foreach(['years'=>'stat_years','projects'=>'stat_projects','clients'=>'stat_clients','services'=>'stat_services'] as $label=>$key)
                     <div class="text-center">
                         <div class="text-primary text-3xl md:text-4xl font-black counter" data-target="{{ setting($key) }}">0</div>

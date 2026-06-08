@@ -8,5 +8,8 @@ export function initNavbar() {
     };
     apply();
     window.addEventListener('scroll', apply);
-    toggle?.addEventListener('click', () => menu.classList.toggle('hidden'));
+    toggle?.addEventListener('click', () => {
+        const open = menu.classList.toggle('hidden');
+        toggle.textContent = open ? '☰' : '✕';
+    });
 }

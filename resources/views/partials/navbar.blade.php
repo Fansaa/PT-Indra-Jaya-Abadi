@@ -36,7 +36,7 @@
         </div>
         <button id="nav-toggle" class="lg:hidden text-white text-2xl leading-none">☰</button>
     </nav>
-    <div id="mobile-menu" class="lg:hidden hidden bg-navy-dark/95 backdrop-blur-md px-5 py-4 flex-col gap-3 border-t border-white/10">
+    <div id="mobile-menu" class="lg:hidden hidden bg-navy-dark/95 backdrop-blur-md px-5 py-4 border-t border-white/10">
         <a href="{{ url('/') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.home') }}</a>
         <a href="{{ url('/about') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.about') }}</a>
         <a href="{{ url('/projects') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.projects') }}</a>
