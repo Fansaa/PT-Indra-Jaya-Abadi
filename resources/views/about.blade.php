@@ -6,9 +6,9 @@
 <x-page-header title="{{ __('messages.sections.about') }}" subtitle="{{ __('messages.about_page.intro_label') }}" />
 
 {{-- Introduction --}}
-<section class="bg-white py-20">
-    <div class="max-w-7xl mx-auto px-5">
-        <div class="grid md:grid-cols-2 gap-12 items-start">
+<section class="bg-white min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
             <div class="reveal-left">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.intro_label') }}</p>
                 <h2 class="text-ink text-3xl font-black mb-6">PT Indra Jaya Abadi</h2>
@@ -21,27 +21,27 @@
                 <p class="text-muted leading-relaxed">{{ __('messages.about_page.desc3') }}</p>
             </div>
             <div class="reveal-right grid grid-cols-2 gap-3">
-                <img src="{{ asset('images/IMG-20130702-00431_n.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
-                <img src="{{ asset('images/20150420_095922.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
-                <img src="{{ asset('images/20170808_111534-1024x768.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
-                <img src="{{ asset('images/20171120_162657-1024x768.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
+                <img src="{{ asset('images/IMG-20130702-00431_n.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="">
+                <img src="{{ asset('images/20150420_095922.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="">
+                <img src="{{ asset('images/20170808_111534-1024x768.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="">
+                <img src="{{ asset('images/20171120_162657-1024x768.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="">
             </div>
         </div>
     </div>
 </section>
 
 {{-- Vision & Mission --}}
-<section class="bg-navy-dark py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-navy-dark min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.vision_mission_label') }}</p>
         <h2 class="reveal text-white text-3xl font-black text-center mb-10">{{ __('messages.about_page.vision_mission_label') }}</h2>
         <div class="grid md:grid-cols-2 gap-8">
-            <div class="reveal-left bg-navy/50 border border-white/10 rounded-xl p-8">
+            <div class="reveal-left bg-navy/50 border border-white/10 rounded-xl p-10">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">V</div>
                 <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.vision_title') }}</h3>
                 <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.vision_text') }}</p>
             </div>
-            <div class="reveal-right bg-navy/50 border border-white/10 rounded-xl p-8 flex flex-col items-end">
+            <div class="reveal-right bg-navy/50 border border-white/10 rounded-xl p-10 flex flex-col items-end">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">M</div>
                 <h3 class="text-white text-xl font-black mb-4 text-right">{{ __('messages.about_page.mission_title') }}</h3>
                 <p class="text-white/70 leading-relaxed text-right">{{ __('messages.about_page.mission_text') }}</p>
@@ -51,8 +51,8 @@
 </section>
 
 {{-- Culture PINTAR --}}
-<section class="bg-surface py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-surface min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.culture_label') }}</p>
         <h2 class="reveal text-ink text-3xl font-black text-center mb-10">{{ __('messages.about_page.culture_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -64,7 +64,7 @@
                 ['A', 'pintar_a_name', 'pintar_a_desc'],
                 ['R', 'pintar_r_name', 'pintar_r_desc'],
             ] as [$letter, $nameKey, $descKey])
-                <div class="reveal bg-white rounded-xl p-5 border-t-4 border-primary shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
+                <div class="reveal bg-white rounded-xl p-6 border-t-4 border-primary shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center">
                     <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-2xl mb-4">{{ $letter }}</div>
                     <h4 class="text-ink font-bold text-sm mb-2">{{ __('messages.about_page.'.$nameKey) }}</h4>
                     <p class="text-muted text-xs leading-relaxed">{{ __('messages.about_page.'.$descKey) }}</p>
@@ -75,8 +75,8 @@
 </section>
 
 {{-- Scope of Company --}}
-<section class="bg-white py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-white min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.scope_label') }}</p>
         <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.scope_title') }}</h2>
         <div class="grid md:grid-cols-3 gap-6">
@@ -117,7 +117,7 @@
                 ]],
             ] as [$title, $img, $items])
                 <div class="reveal bg-surface rounded-xl overflow-hidden shadow-sm">
-                    <div class="relative h-36">
+                    <div class="relative h-44">
                         <img src="{{ asset('images/'.$img) }}" class="w-full h-full object-cover" alt="{{ $title }}">
                         <div class="absolute inset-0 bg-navy-dark/60"></div>
                         <h3 class="absolute bottom-3 left-4 text-white font-black text-lg">{{ $title }}</h3>
@@ -136,14 +136,14 @@
 </section>
 
 {{-- Civil Struktur Foundation --}}
-<section class="bg-surface py-16">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-surface min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <div class="grid md:grid-cols-2 gap-10 items-center">
-            <img src="{{ asset('images/sipil-struktur.jpg') }}" class="reveal-left rounded-xl w-full h-64 object-cover" alt="">
+            <img src="{{ asset('images/sipil-struktur.jpg') }}" class="reveal-left rounded-xl w-full h-80 object-cover" alt="">
             <div class="reveal-right">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.civil_struct_label') }}</p>
                 <h2 class="text-ink text-3xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
-                <ul class="space-y-2">
+                <ul class="space-y-3">
                     @foreach([
                         __('messages.about_page.civil_struct_item1'),
                         __('messages.about_page.civil_struct_item2'),
@@ -162,11 +162,11 @@
 </section>
 
 {{-- Corporation Partnership --}}
-<section class="bg-navy-dark py-16">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-navy-dark min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="reveal text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
         <h2 class="reveal text-white text-3xl font-black text-center mb-10">{{ __('messages.about_page.partnership_title') }}</h2>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
             @foreach([
                 ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
                 ['PT Krakatau Steel', __('messages.about_page.client_steel_type')],
@@ -177,7 +177,7 @@
                 ['China Harbor Indonesia','Harbor Engineering'],
                 ['But. CCCC China Harbor Consultant','Consultant Partner'],
             ] as [$name, $type])
-                <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-4 text-center">
+                <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center">
                     <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
                     <div class="text-white/40 text-xs">{{ $type }}</div>
                 </div>
@@ -187,8 +187,8 @@
 </section>
 
 {{-- Legalitas --}}
-<section class="bg-white py-20">
-    <div class="max-w-7xl mx-auto px-5">
+<section class="bg-white min-h-screen flex items-center py-20">
+    <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.legality') }}</p>
         <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5 items-stretch">
@@ -203,7 +203,7 @@
             ] as [$name, $desc, $img])
                 <div class="reveal group h-full">
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col h-full">
-                        <div class="relative h-52 bg-slate-100 overflow-hidden cursor-pointer flex-shrink-0"
+                        <div class="relative h-56 bg-slate-100 overflow-hidden cursor-pointer flex-shrink-0"
                              onclick="openLightbox('{{ asset('images/'.$img) }}', '{{ $name }}')">
                             <img src="{{ asset('images/'.$img) }}" alt="{{ $name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition"></div>
