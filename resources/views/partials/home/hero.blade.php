@@ -7,18 +7,18 @@
 
     <div class="relative z-10 max-w-7xl mx-auto px-5 w-full pt-24 pb-16">
         <div class="max-w-2xl">
-            <p class="text-primary text-xs font-bold tracking-[0.3em] mb-5 uppercase">{{ __('messages.hero.tagline') }}</p>
+            <p id="hero-tagline" class="text-primary text-xs font-bold tracking-[0.3em] mb-5 uppercase">{{ __('messages.hero.tagline') }}</p>
             <h1 id="hero-title" class="text-white text-5xl md:text-6xl font-black leading-tight mb-6">
                 PT Indra Jaya<br><span class="text-primary">Abadi</span>
             </h1>
-            <p class="text-white/75 text-base md:text-lg mb-8 leading-relaxed max-w-xl">
+            <p id="hero-desc" class="text-white/75 text-base md:text-lg mb-8 leading-relaxed max-w-xl">
                 {{ __('messages.hero.description') }}
             </p>
-            <div class="flex flex-wrap gap-3 mb-14">
+            <div id="hero-btns" class="flex flex-wrap gap-3 mb-14">
                 <a href="#services" class="bg-primary text-black px-7 py-3 rounded font-bold hover:bg-yellow-400 transition-colors">{{ __('messages.hero.cta_services') }}</a>
                 <a href="#contact" class="border border-white/40 text-white px-7 py-3 rounded hover:bg-white/10 transition-colors">{{ __('messages.hero.cta_contact') }}</a>
             </div>
-            <div class="grid grid-cols-4 gap-6 max-w-lg">
+            <div id="hero-stats" class="grid grid-cols-4 gap-6 max-w-lg">
                 @foreach(['years'=>'stat_years','projects'=>'stat_projects','clients'=>'stat_clients','services'=>'stat_services'] as $label=>$key)
                     <div class="text-center">
                         <div class="text-primary text-3xl md:text-4xl font-black counter" data-target="{{ setting($key) }}">0</div>

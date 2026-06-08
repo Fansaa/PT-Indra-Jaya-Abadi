@@ -5,11 +5,11 @@
         <div class="absolute inset-0 bg-navy-dark/80"></div>
     </div>
     <div class="relative z-10 max-w-7xl mx-auto px-5">
-        <h1 class="text-white text-4xl md:text-5xl font-black mb-2">{{ $title }}</h1>
+        <h1 id="ph-title" class="text-white text-4xl md:text-5xl font-black mb-2">{{ $title }}</h1>
         @if($subtitle)
-            <p class="text-white/60 text-base">{{ $subtitle }}</p>
+            <p id="ph-sub" class="text-white/60 text-base">{{ $subtitle }}</p>
         @endif
-        <div class="flex items-center gap-2 mt-4 text-sm text-white/40">
+        <div id="ph-breadcrumb" class="flex items-center gap-2 mt-4 text-sm text-white/40">
             <a href="{{ url('/') }}" class="hover:text-primary transition-colors">Home</a>
             <span>/</span>
             <span class="text-white/70">{{ $title }}</span>
