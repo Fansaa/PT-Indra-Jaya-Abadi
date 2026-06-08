@@ -1,5 +1,6 @@
 @extends('layouts.app')
-@section('title', __('messages.nav.gallery'))
+@section('title', __('messages.nav.gallery').' — '.setting('company_name'))
+@section('meta', __('messages.pages.gallery_subtitle'))
 @section('content')
 <x-page-header title="{{ __('messages.nav.gallery') }}" subtitle="{{ __('messages.pages.gallery_subtitle') }}" />
 <section class="bg-white py-16 min-h-screen">
@@ -17,7 +18,7 @@
                      onclick="openGalleryLightbox(this.dataset.src, this.dataset.date)">
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
                         <div class="relative h-44 bg-slate-100 overflow-hidden">
-                            <img src="{{ $thumbSrc }}" alt=""
+                            <img src="{{ $thumbSrc }}" alt="{{ $photo->created_at->locale(app()->getLocale())->translatedFormat('F Y') }}"
                                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
                             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition"></div>
                         </div>

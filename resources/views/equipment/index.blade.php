@@ -1,5 +1,6 @@
 @extends('layouts.app')
-@section('title', __('messages.nav.equipment'))
+@section('title', __('messages.nav.equipment').' — '.setting('company_name'))
+@section('meta', __('messages.pages.equipment_subtitle'))
 @section('content')
 <x-page-header title="{{ __('messages.nav.equipment') }}" subtitle="{{ __('messages.pages.equipment_subtitle') }}" />
 <section class="bg-white py-16 min-h-screen">

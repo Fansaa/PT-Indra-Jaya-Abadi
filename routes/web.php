@@ -7,6 +7,7 @@ use App\Http\Controllers\GalleryController;
 use App\Http\Controllers\EquipmentController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\AboutController;
+use App\Http\Controllers\SitemapController;
 
 Route::get('/locale/{locale}', [LocaleController::class, 'switch'])->name('locale.switch');
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -16,4 +17,5 @@ Route::get('/projects/{project}', [ProjectController::class, 'show'])->name('pro
 Route::get('/gallery', [GalleryController::class, 'index'])->name('gallery.index');
 Route::get('/equipment', [EquipmentController::class, 'index'])->name('equipment.index');
 Route::get('/contact', fn() => redirect('/#contact'))->name('contact');
-Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
+Route::post('/contact', [ContactController::class, 'store'])->name('contact.store')->middleware('throttle:5,1');
+Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');

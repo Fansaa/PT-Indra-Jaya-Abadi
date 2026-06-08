@@ -1,5 +1,7 @@
 @extends('layouts.app')
-@section('title', $project->localized('title'))
+@section('title', $project->localized('title').' — '.setting('company_name'))
+@section('meta', \Illuminate\Support\Str::limit($project->localized('description') ?: $project->client.' · '.$project->location, 155))
+@section('og_image', $project->first_image_url)
 @section('content')
 <x-page-header title="{{ $project->localized('title') }}" subtitle="{{ $project->client }} · {{ $project->location }}" />
 <section class="bg-white py-16 min-h-screen">
@@ -24,7 +26,7 @@
         @if(!empty($project->images))
             <div class="flex flex-col gap-4">
                 @foreach($project->images as $img)
-                    <img src="{{ $project->resolveImageUrl($img) }}" class="rounded-lg w-full" alt="">
+                    <img src="{{ $project->resolveImageUrl($img) }}" class="rounded-lg w-full" alt="{{ $project->localized('title') }} — {{ $loop->iteration }}">
                 @endforeach
             </div>
         @endif

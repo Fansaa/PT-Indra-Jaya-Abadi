@@ -20,7 +20,7 @@ class Project extends Model {
             ->dontLogEmptyChanges()
             ->useLogName('project');
     }
-    protected $guarded = [];
+    protected $fillable = ['title_id', 'title_en', 'description_id', 'description_en', 'client', 'location', 'category', 'start_date', 'end_date', 'featured', 'images', 'slug'];
     protected $casts = ['images' => 'array', 'featured' => 'boolean',
         'start_date' => 'date', 'end_date' => 'date'];
 

@@ -7,6 +7,8 @@ class LocaleController extends Controller {
         if (in_array($locale, ['id', 'en'])) {
             session(['locale' => $locale]);
         }
-        return back();
+        $previous = url()->previous();
+        $safe = str_starts_with($previous, config('app.url')) ? $previous : url('/');
+        return redirect()->to($safe);
     }
 }

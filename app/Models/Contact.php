@@ -5,7 +5,7 @@ use Spatie\Activitylog\Support\LogOptions;
 use Spatie\Activitylog\Models\Concerns\LogsActivity;
 
 class Contact extends Model {
-    protected $guarded = [];
+    protected $fillable = ['name', 'email', 'phone', 'subject', 'message', 'read_at'];
     protected $casts = ['read_at' => 'datetime'];
     use LogsActivity;
 

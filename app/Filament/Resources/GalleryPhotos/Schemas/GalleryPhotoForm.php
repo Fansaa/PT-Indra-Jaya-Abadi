@@ -24,6 +24,8 @@ class GalleryPhotoForm
                 FileUpload::make('image')
                     ->label('Ganti Foto / Upload Foto Baru')
                     ->image()
+                    ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp'])
+                    ->maxSize(5120)
                     ->imagePreviewHeight('200')
                     ->disk('public_images')
                     ->directory('images')

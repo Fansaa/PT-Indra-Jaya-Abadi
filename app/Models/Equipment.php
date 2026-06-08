@@ -24,7 +24,7 @@ class Equipment extends Model {
             ->useLogName('equipment');
     }
     protected $table = 'equipment';
-    protected $guarded = [];
+    protected $fillable = ['name_id', 'name_en', 'description_id', 'description_en', 'type', 'image', 'specs', 'available'];
     protected $casts = ['specs' => 'array', 'available' => 'boolean'];
 
     public function getImageUrlAttribute(): string

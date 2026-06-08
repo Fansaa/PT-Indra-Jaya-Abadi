@@ -17,7 +17,8 @@
                     <span>{{ setting('email') }}</span>
                 </div>
             </div>
-            <iframe src="{{ setting('maps_embed') }}" title="Lokasi PT Indra Jaya Abadi" class="w-full h-72 rounded-xl border-0" loading="lazy"></iframe>
+            @php $mapsUrl = str_starts_with(setting('maps_embed',''), 'https://') ? setting('maps_embed') : ''; @endphp
+            <iframe src="{{ $mapsUrl }}" title="Lokasi PT Indra Jaya Abadi" class="w-full h-72 rounded-xl border-0" loading="lazy"></iframe>
         </div>
         @include('partials.home.contact-form')
     </div>

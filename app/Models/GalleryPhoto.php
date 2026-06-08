@@ -8,7 +8,7 @@ use Spatie\Activitylog\Support\LogOptions;
 use Spatie\Activitylog\Models\Concerns\LogsActivity;
 
 class GalleryPhoto extends Model {
-    protected $guarded = [];
+    protected $fillable = ['image', 'title', 'caption', 'category', 'order', 'created_at'];
     use LogsActivity;
 
     protected static function booted(): void {

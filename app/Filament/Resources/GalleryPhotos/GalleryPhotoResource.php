@@ -9,6 +9,7 @@ use App\Filament\Resources\GalleryPhotos\Schemas\GalleryPhotoForm;
 use App\Filament\Resources\GalleryPhotos\Tables\GalleryPhotosTable;
 use App\Models\GalleryPhoto;
 use BackedEnum;
+use Filament\Facades\Filament;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -19,6 +20,11 @@ class GalleryPhotoResource extends Resource
     protected static ?string $model = GalleryPhoto::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+
+    public static function canViewAny(): bool
+    {
+        return Filament::auth()->user()?->isAdmin() ?? false;
+    }
 
     public static function form(Schema $schema): Schema
     {
