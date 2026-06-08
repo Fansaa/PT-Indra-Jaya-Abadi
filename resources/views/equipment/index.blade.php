@@ -9,7 +9,7 @@
                 @foreach($equipment as $item)
                     <div class="reveal bg-surface rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
                         <div class="h-52 overflow-hidden bg-navy-dark">
-                            <img src="{{ asset($item->image ?: 'images/alat-berat.jpg') }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="{{ $item->localized('name') }}" loading="lazy">
+                            <img src="{{ asset($item->image ?: 'images/alat-berat.webp') }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="{{ $item->localized('name') }}" loading="lazy">
                         </div>
                         <div class="p-5">
                             <h3 class="text-ink font-bold text-lg">{{ $item->localized('name') }}</h3>
