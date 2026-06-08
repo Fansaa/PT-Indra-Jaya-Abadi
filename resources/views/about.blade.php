@@ -9,7 +9,7 @@
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid md:grid-cols-2 gap-12 items-start">
-            <div>
+            <div class="reveal-left">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.intro_label') }}</p>
                 <h2 class="text-ink text-3xl font-black mb-6">PT Indra Jaya Abadi</h2>
                 <p class="text-muted leading-relaxed mb-4">{{ __('messages.about_page.desc1') }}</p>
@@ -20,7 +20,7 @@
                 </ul>
                 <p class="text-muted leading-relaxed">{{ __('messages.about_page.desc3') }}</p>
             </div>
-            <div class="grid grid-cols-2 gap-3">
+            <div class="reveal-right grid grid-cols-2 gap-3">
                 <img src="{{ asset('images/IMG-20130702-00431_n.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
                 <img src="{{ asset('images/20150420_095922.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
                 <img src="{{ asset('images/20170808_111534-1024x768.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
@@ -33,14 +33,14 @@
 {{-- Vision & Mission --}}
 <section class="bg-navy-dark py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.vision_mission_label') }}</p>
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.vision_mission_label') }}</p>
         <div class="grid md:grid-cols-2 gap-8 mt-8">
-            <div class="bg-navy/50 border border-white/10 rounded-xl p-8">
+            <div class="reveal-left bg-navy/50 border border-white/10 rounded-xl p-8">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">V</div>
                 <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.vision_title') }}</h3>
                 <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.vision_text') }}</p>
             </div>
-            <div class="bg-navy/50 border border-white/10 rounded-xl p-8">
+            <div class="reveal-right bg-navy/50 border border-white/10 rounded-xl p-8">
                 <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-black font-black text-xl mb-4">M</div>
                 <h3 class="text-white text-xl font-black mb-4">{{ __('messages.about_page.mission_title') }}</h3>
                 <p class="text-white/70 leading-relaxed">{{ __('messages.about_page.mission_text') }}</p>
@@ -52,8 +52,8 @@
 {{-- Culture PINTAR --}}
 <section class="bg-surface py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.culture_label') }}</p>
-        <h2 class="text-ink text-3xl font-black text-center mb-10">{{ __('messages.about_page.culture_title') }}</h2>
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase text-center">{{ __('messages.about_page.culture_label') }}</p>
+        <h2 class="reveal text-ink text-3xl font-black text-center mb-10">{{ __('messages.about_page.culture_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             @foreach([
                 ['P', 'pintar_p_name', 'pintar_p_desc'],
@@ -76,8 +76,8 @@
 {{-- Scope of Company --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.scope_label') }}</p>
-        <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.about_page.scope_title') }}</h2>
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.scope_label') }}</p>
+        <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.scope_title') }}</h2>
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
                 ['Civil Work', 'sipil1.jpg', [
@@ -138,8 +138,8 @@
 <section class="bg-surface py-16">
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid md:grid-cols-2 gap-10 items-center">
-            <img src="{{ asset('images/sipil-struktur.jpg') }}" class="rounded-xl w-full h-64 object-cover" alt="">
-            <div>
+            <img src="{{ asset('images/sipil-struktur.jpg') }}" class="reveal-left rounded-xl w-full h-64 object-cover" alt="">
+            <div class="reveal-right">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.civil_struct_label') }}</p>
                 <h2 class="text-ink text-2xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
                 <ul class="space-y-2">
@@ -163,8 +163,8 @@
 {{-- Corporation Partnership --}}
 <section class="bg-navy-dark py-16">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
-        <h3 class="text-white text-2xl font-black text-center mb-8">{{ __('messages.about_page.partnership_title') }}</h3>
+        <p class="reveal text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
+        <h3 class="reveal text-white text-2xl font-black text-center mb-8">{{ __('messages.about_page.partnership_title') }}</h3>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
             @foreach([
                 ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
@@ -176,7 +176,7 @@
                 ['China Harbor Indonesia','Harbor Engineering'],
                 ['But. CCCC China Harbor Consultant','Consultant Partner'],
             ] as [$name, $type])
-                <div class="bg-navy/50 border border-white/10 rounded-xl p-4 text-center">
+                <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-4 text-center">
                     <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
                     <div class="text-white/40 text-xs">{{ $type }}</div>
                 </div>
@@ -188,8 +188,8 @@
 {{-- Legalitas --}}
 <section class="bg-white py-20">
     <div class="max-w-7xl mx-auto px-5">
-        <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.legality') }}</p>
-        <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.sections.legality') }}</p>
+        <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5 items-stretch">
             @foreach([
                 ['Akta Pendirian PT. Indra Jaya Abadi','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
