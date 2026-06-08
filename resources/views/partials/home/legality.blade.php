@@ -4,10 +4,10 @@
         <h2 class="text-ink text-3xl font-black mb-10">{{ __('messages.sections.legality') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
             @foreach([
-                ['Akta Pendirian','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
-                ['SIUP Menengah','Surat Izin Usaha Perdagangan','SIUP-Menengah.jpg'],
-                ['TDP','Tanda Daftar Perusahaan','TDP-PT.-Indra-Jaya-Abadi.jpg'],
-                ['SBU','Sertifikat Badan Usaha','SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
+                [__('messages.legality.akta_name'), __('messages.legality.akta_desc'), 'Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
+                [__('messages.legality.siup_name'), __('messages.legality.siup_desc'), 'SIUP-Menengah.jpg'],
+                [__('messages.legality.tdp_name'),  __('messages.legality.tdp_desc'),  'TDP-PT.-Indra-Jaya-Abadi.jpg'],
+                [__('messages.legality.sbu_name'),  __('messages.legality.sbu_desc'),  'SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
             ] as [$name, $desc, $img])
                 <div class="reveal group">
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow">

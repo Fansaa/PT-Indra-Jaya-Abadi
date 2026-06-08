@@ -7,7 +7,7 @@
                 ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
                 ['PT Krakatau Steel', __('messages.about_page.client_steel_type')],
                 ['Indonesia Power', __('messages.about_page.client_power_type')],
-                ['PT Lestari Banten Energi','Coal Fired Power Plant'],
+                ['PT Lestari Banten Energi', __('messages.about_page.client_coal_type')],
             ] as [$name, $type])
                 <div class="bg-navy/50 border border-white/10 rounded-2xl p-8 text-center hover:border-primary/50 transition-colors">
                     <div class="text-white font-bold mb-2">{{ $name }}</div>

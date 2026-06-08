@@ -83,7 +83,7 @@
         <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.scope_title') }}</h2>
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
-                ['Civil Work', 'sipil1.jpg', [
+                [__('messages.scope_titles.civil'), 'sipil1.jpg', [
                     __('messages.about_page.civil_foundation'),
                     __('messages.about_page.scope_structure'),
                     __('messages.about_page.scope_dike'),
@@ -97,21 +97,21 @@
                     __('messages.about_page.scope_thermal'),
                     __('messages.about_page.scope_painting'),
                 ]],
-                ['Heavy Equipment', 'alat-berat.jpg', [
+                [__('messages.scope_titles.equipment'), 'alat-berat.jpg', [
                     __('messages.about_page.scope_excavator'), __('messages.about_page.scope_breaker'), __('messages.about_page.scope_loader'),
                     __('messages.about_page.scope_trucking'), __('messages.about_page.scope_forklift'), __('messages.about_page.scope_crane'),
                 ]],
-                ['Maintenance', 'Pekerjaan-PUMPIT.jpg', [
+                [__('messages.scope_titles.maintenance'), 'Pekerjaan-PUMPIT.jpg', [
                     __('messages.about_page.scope_repair'),
                     __('messages.about_page.scope_retubing'),
                 ]],
-                ['Building', 'about-header.jpg', [
+                [__('messages.scope_titles.building'), 'about-header.jpg', [
                     __('messages.about_page.building_foundation'), __('messages.about_page.scope_wall_roof'),
                     __('messages.about_page.scope_interior'), __('messages.about_page.scope_architectural'),
                     __('messages.about_page.building_renovation'),
                     __('messages.about_page.building_demolition'), __('messages.about_page.building_design_build'),
                 ]],
-                ['General Facilities', '20140606_094835.jpg', [
+                [__('messages.scope_titles.general'), '20140606_094835.jpg', [
                     __('messages.about_page.scope_landscape'),
                     __('messages.about_page.scope_public_facilities'),
                     __('messages.about_page.scope_site_prep'), __('messages.about_page.scope_embankment'),
@@ -199,13 +199,13 @@
         <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5 items-stretch">
             @foreach([
-                ['Akta Pendirian PT. Indra Jaya Abadi','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
-                ['Akta Berita Acara Rapat','28 Agustus 2014 — Notaris JONIFA, SH','Akta-PT.jpg'],
-                ['Akta Pernyataan Keputusan Rapat','No. 22 — 15 Januari 2017','Akta-Perubahan.jpg'],
-                ['Sertifikat Badan Usaha Jasa Pelaksana Konstruksi','No. 0183549 — LPJK Provinsi Banten','SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
-                ['Ijin Usaha Jasa Konstruksi Nasional','No. 1-3604-000462-2-00037','SBU-PT.-Indra-Jaya-Abadi-2.jpg'],
-                ['Surat Izin Usaha Perdagangan (SIUP) Menengah','No. 503/000020/30-01-DPMPTSP','SIUP-Menengah.jpg'],
-                ['Tanda Daftar Perusahaan Perseroan Terbatas','No. TDP 300114201800','TDP-PT.-Indra-Jaya-Abadi.jpg'],
+                [__('messages.legality.akta_full_name'), __('messages.legality.akta_desc'),     'Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
+                [__('messages.legality.akta_bap_name'), __('messages.legality.akta_bap_desc'), 'Akta-PT.jpg'],
+                [__('messages.legality.akta_pkr_name'), __('messages.legality.akta_pkr_desc'), 'Akta-Perubahan.jpg'],
+                [__('messages.legality.sbu_full_name'),  __('messages.legality.sbu_full_desc'), 'SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
+                [__('messages.legality.iujk_name'),      __('messages.legality.iujk_desc'),     'SBU-PT.-Indra-Jaya-Abadi-2.jpg'],
+                [__('messages.legality.siup_full_name'), __('messages.legality.siup_full_desc'),'SIUP-Menengah.jpg'],
+                [__('messages.legality.tdp_full_name'),  __('messages.legality.tdp_full_desc'), 'TDP-PT.-Indra-Jaya-Abadi.jpg'],
             ] as [$name, $desc, $img])
                 <div class="reveal group h-full">
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col h-full">
