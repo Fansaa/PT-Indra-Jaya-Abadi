@@ -10,10 +10,8 @@
                     {{ __('messages.common.read_more') }}
                 </a>
             </div>
-            <div class="reveal-right grid grid-cols-2 gap-4">
-                <img src="{{ asset('images/IMG-20130514-00323_n.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="Project">
-                <img src="{{ asset('images/20150420_095922.jpg') }}" class="rounded-xl w-full h-56 object-cover" alt="Project">
-                <img src="{{ asset('images/header1.jpg') }}" class="rounded-xl w-full h-56 object-cover col-span-2" alt="Project">
+            <div class="reveal-right flex items-center justify-center">
+                <img src="{{ asset('images/logo.png') }}" class="w-full max-w-md drop-shadow-xl" alt="{{ setting('company_name') }}">
             </div>
         </div>
     </div>
