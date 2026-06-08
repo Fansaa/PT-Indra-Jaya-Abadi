@@ -11,7 +11,7 @@ class SettingSeeder extends Seeder {
             'address' => 'Jl. Salira Indah No. 46 Pulo Ampel, Serang – Banten',
             'phone' => '(0254) 5750120',
             'email' => 'indrajayaabadi@yahoo.co.id',
-            'website' => 'indrajayaabadi.com',
+            'website' => 'indrajayaabadi.co.id',
             'maps_embed' => 'https://www.google.com/maps?q=Pulo+Ampel+Serang+Banten&output=embed',
             'stat_years' => '20', 'stat_projects' => '16',
             'stat_clients' => '5', 'stat_services' => '6',

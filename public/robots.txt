@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /admin
 Disallow: /storage/
-Sitemap: https://www.indrajayaabadi.com/sitemap.xml
+Sitemap: https://www.indrajayaabadi.co.id/sitemap.xml

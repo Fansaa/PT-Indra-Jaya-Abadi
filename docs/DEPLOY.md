@@ -1,4 +1,4 @@
-# Deploy Guide — Domainesia Shared Hosting
+# Deploy Guide — Rumahweb Shared Hosting
 
 ## 1. Persiapan Lokal
 
@@ -20,6 +20,8 @@ Upload seluruh project ke server via FileManager cPanel atau FTP.
 - Di cPanel → **Domains** → pilih domain → ubah Document Root ke `indra-jaya-abadi-web/public`
 - Atau gunakan subdomain/addon domain dengan root `public_html/indra-jaya-abadi-web/public`
 
+> **Rumahweb note:** Pastikan PHP Selector di cPanel sudah pilih PHP 8.3. Aktifkan extension yang dibutuhkan (lihat bagian bawah).
+
 ---
 
 ## 3. Buat Database MySQL di cPanel
@@ -38,7 +40,7 @@ Edit `.env` di server (jangan commit ke git):
 ```env
 APP_ENV=production
 APP_DEBUG=false
-APP_URL=https://indrajayaabadi.com
+APP_URL=https://indrajayaabadi.co.id
 
 DB_CONNECTION=mysql
 DB_HOST=localhost
@@ -47,13 +49,19 @@ DB_DATABASE=username_indrajaya
 DB_USERNAME=username_dbuser
 DB_PASSWORD=your_db_password
 
+SESSION_ENCRYPT=true
+SESSION_SECURE_COOKIE=true
+SESSION_DOMAIN=.indrajayaabadi.co.id
+
+LOG_LEVEL=error
+
 MAIL_MAILER=smtp
 MAIL_HOST=smtp.resend.com
 MAIL_PORT=587
 MAIL_USERNAME=resend
 MAIL_PASSWORD=your_resend_api_key
 MAIL_ENCRYPTION=tls
-MAIL_FROM_ADDRESS="noreply@indrajayaabadi.com"
+MAIL_FROM_ADDRESS="noreply@indrajayaabadi.co.id"
 MAIL_FROM_NAME="PT Indra Jaya Abadi"
 
 RESEND_API_KEY=re_xxxxxxxxxxxxxxxxx
@@ -115,41 +123,57 @@ Atau reset via Tinker:
 
 ```bash
 php artisan tinker
-> \App\Models\User::where('email', 'admin@indrajayaabadi.com')->first()->update(['password' => bcrypt('password_baru_kuat')]);
+> \App\Models\User::where('email', 'admin@indrajayaabadi.co.id')->first()->update(['password' => bcrypt('password_baru_kuat')]);
 ```
 
-**PENTING:** Default password `password` dari Task 1 HARUS diganti sebelum go-live.
+**PENTING:** Default password `password` dari seeder HARUS diganti sebelum go-live.
 
 ---
 
 ## 10. Checklist Go-Live
 
 - [ ] `APP_DEBUG=false` di `.env`
+- [ ] `APP_URL=https://indrajayaabadi.co.id` di `.env`
+- [ ] `SESSION_SECURE_COOKIE=true` + `SESSION_ENCRYPT=true` di `.env`
 - [ ] Admin password sudah diganti
 - [ ] `RESEND_API_KEY` valid — test kirim form kontak
 - [ ] `php artisan config:cache` & `route:cache` sudah dijalankan
 - [ ] `public/build/` ter-upload (hasil `npm run build` lokal)
 - [ ] Storage link aktif — coba upload foto di `/admin`
+- [ ] SSL aktif (Rumahweb free SSL via cPanel → SSL/TLS)
 - [ ] Cek halaman `/admin` bisa login
 - [ ] Cek form kontak di homepage kirim email
 - [ ] Cek language switch ID ↔ EN
+- [ ] Verifikasi sitemap: `https://indrajayaabadi.co.id/sitemap.xml`
 
 ---
 
 ## PHP Extensions yang Dibutuhkan
 
-Domainesia harus aktifkan di cPanel → **PHP Selector** atau `php.ini`:
+Aktifkan di cPanel → **PHP Selector** → **Extensions**:
 
-- `ext-intl` (Filament)
-- `ext-zip` (Filament)
-- `ext-pdo_mysql`
-- `ext-mbstring`
-- `ext-openssl`
+- `intl` (Filament)
+- `zip` (Filament)
+- `pdo_mysql`
+- `mbstring`
+- `openssl`
+- `gd` (WebP image conversion di Observer)
+- `exif` (opsional, untuk metadata gambar)
 
 ---
 
 ## Catatan Versi
 
-- PHP minimum: **8.2** (direkomendasikan 8.3+)
+- PHP minimum: **8.2** (direkomendasikan **8.3**)
 - Node/npm hanya dibutuhkan lokal untuk `npm run build`
 - Upload `public/build/` hasil build, bukan source `resources/js/`
+
+---
+
+## Rumahweb — Catatan Khusus
+
+- **.htaccess** sudah dikonfigurasi untuk security headers dan WebP auto-serve. Pastikan `mod_headers` dan `mod_rewrite` aktif (default aktif di Rumahweb).
+- **Session driver** pakai `database` — pastikan tabel `sessions` ter-migrate sebelum login.
+- **Symlink** (`storage:link`) biasanya bisa dijalankan via SSH Terminal di cPanel Rumahweb.
+- **Composer** bisa dijalankan via SSH. Rumahweb paket Business ke atas biasanya ada akses SSH.
+- Jika tidak ada SSH, upload `vendor/` dari lokal dan jalankan seeder via cPanel **phpMyAdmin** + import SQL, atau gunakan Laravel Forge / Ploi sebagai alternatif deploy tool.
