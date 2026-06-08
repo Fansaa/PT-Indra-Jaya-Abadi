@@ -59,5 +59,6 @@
     <main>@yield('content')</main>
     @include('partials.footer')
     @stack('modals')
+    <script>document.querySelectorAll('.js-email').forEach(function(el){el.textContent=el.dataset.u+'@'+el.dataset.d;});</script>
 </body>
 </html>

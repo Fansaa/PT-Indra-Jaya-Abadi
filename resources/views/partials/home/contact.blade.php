@@ -12,9 +12,10 @@
                     <span class="text-xl shrink-0">📞</span>
                     <span>{{ setting('phone') }}</span>
                 </div>
+                @php $ep = explode('@', setting('email', '')); @endphp
                 <div class="flex items-start gap-3">
                     <span class="text-xl shrink-0">✉</span>
-                    <span>{{ setting('email') }}</span>
+                    <span class="js-email" data-u="{{ $ep[0] ?? '' }}" data-d="{{ $ep[1] ?? '' }}">{{ $ep[0] ?? '' }} [at] {{ $ep[1] ?? '' }}</span>
                 </div>
             </div>
             @php $mapsUrl = str_starts_with(setting('maps_embed',''), 'https://') ? setting('maps_embed') : ''; @endphp

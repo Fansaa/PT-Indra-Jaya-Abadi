@@ -8,7 +8,10 @@
             <div class="text-white font-bold text-sm mb-4 uppercase tracking-widest">{{ __('messages.sections.contact') }}</div>
             <div class="flex items-start gap-2"><span class="text-primary shrink-0">📍</span> {{ setting('address') }}</div>
             <div class="flex items-center gap-2"><span class="text-primary shrink-0">📞</span> {{ setting('phone') }}</div>
-            <div class="flex items-center gap-2"><span class="text-primary shrink-0">✉</span> {{ setting('email') }}</div>
+            @php $ep = explode('@', setting('email', '')); @endphp
+            <div class="flex items-center gap-2"><span class="text-primary shrink-0">✉</span>
+                <span class="js-email" data-u="{{ $ep[0] ?? '' }}" data-d="{{ $ep[1] ?? '' }}">{{ $ep[0] ?? '' }} [at] {{ $ep[1] ?? '' }}</span>
+            </div>
         </div>
         <div class="md:text-right">
             <div class="text-white font-bold text-sm mb-4 uppercase tracking-widest">{{ __('messages.footer.nav_title') }}</div>
