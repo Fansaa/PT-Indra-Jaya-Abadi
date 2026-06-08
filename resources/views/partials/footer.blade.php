@@ -11,7 +11,7 @@
             <div class="flex items-center gap-2"><span class="text-primary shrink-0">✉</span> {{ setting('email') }}</div>
         </div>
         <div class="md:text-right">
-            <div class="text-white font-bold text-sm mb-4 uppercase tracking-widest">Navigasi</div>
+            <div class="text-white font-bold text-sm mb-4 uppercase tracking-widest">{{ __('messages.footer.nav_title') }}</div>
             <nav class="flex flex-col gap-2.5 text-sm md:items-end">
                 <a href="{{ url('/') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.home') }}</a>
                 <a href="{{ url('/about') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.about') }}</a>

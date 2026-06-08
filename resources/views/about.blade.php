@@ -11,7 +11,7 @@
         <div class="grid md:grid-cols-2 gap-12 items-center">
             <div class="reveal-left">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.intro_label') }}</p>
-                <h2 class="text-ink text-3xl font-black mb-6">PT Indra Jaya Abadi</h2>
+                <h2 class="text-ink text-3xl font-black mb-6">{{ setting('company_name') }}</h2>
                 <p class="text-muted leading-relaxed mb-4">{{ __('messages.about_page.desc1') }}</p>
                 <p class="text-muted leading-relaxed mb-4">{{ __('messages.about_page.desc2') }}</p>
                 <ul class="mb-4 space-y-1">
@@ -85,37 +85,37 @@
             @foreach([
                 ['Civil Work', 'sipil1.jpg', [
                     __('messages.about_page.civil_foundation'),
-                    'Structure Concrete',
-                    'Dike, Tank Foundation, Heavy Equipment Foundation',
-                    'Retaining Wall','Paving',
-                    'Road and Pavement','Graveling',
-                    __('messages.about_page.civil_sanitation'),'U/G Facilities',
+                    __('messages.about_page.scope_structure'),
+                    __('messages.about_page.scope_dike'),
+                    __('messages.about_page.scope_retaining'), __('messages.about_page.scope_paving'),
+                    __('messages.about_page.scope_road_pavement'), __('messages.about_page.scope_graveling'),
+                    __('messages.about_page.civil_sanitation'), 'U/G Facilities',
                 ]],
                 [__('messages.about_page.construction_scope'), 'konstruksi.jpg', [
-                    'Erection of Equipment',
-                    'Piping Installation',
-                    'Thermal Insulation',
-                    'Painting and Sand Blasting',
+                    __('messages.about_page.scope_erection'),
+                    __('messages.about_page.scope_piping'),
+                    __('messages.about_page.scope_thermal'),
+                    __('messages.about_page.scope_painting'),
                 ]],
                 ['Heavy Equipment', 'alat-berat.jpg', [
-                    'Excavator','Breaker','Loader',
-                    'Trucking / Dump Truck','Forklift','Crane',
+                    __('messages.about_page.scope_excavator'), __('messages.about_page.scope_breaker'), __('messages.about_page.scope_loader'),
+                    __('messages.about_page.scope_trucking'), __('messages.about_page.scope_forklift'), __('messages.about_page.scope_crane'),
                 ]],
                 ['Maintenance', 'Pekerjaan-PUMPIT.jpg', [
-                    'Repair & Maintenance Work of Paint Equipment',
-                    'Retubing Work of Heat Exchanger',
+                    __('messages.about_page.scope_repair'),
+                    __('messages.about_page.scope_retubing'),
                 ]],
                 ['Building', 'about-header.jpg', [
-                    __('messages.about_page.building_foundation'),'Wall & Roof',
-                    'Interior & Exterior','Architectural',
+                    __('messages.about_page.building_foundation'), __('messages.about_page.scope_wall_roof'),
+                    __('messages.about_page.scope_interior'), __('messages.about_page.scope_architectural'),
                     __('messages.about_page.building_renovation'),
-                    __('messages.about_page.building_demolition'),__('messages.about_page.building_design_build'),
+                    __('messages.about_page.building_demolition'), __('messages.about_page.building_design_build'),
                 ]],
                 ['General Facilities', '20140606_094835.jpg', [
-                    'Landscape',
-                    'Public Facilities (Temporary & Permanent)',
-                    'Site Preparation','Embankment',
-                    'Road','Plant Area Maintenance',
+                    __('messages.about_page.scope_landscape'),
+                    __('messages.about_page.scope_public_facilities'),
+                    __('messages.about_page.scope_site_prep'), __('messages.about_page.scope_embankment'),
+                    __('messages.about_page.scope_road'), __('messages.about_page.scope_plant_maintenance'),
                 ]],
             ] as [$title, $img, $items])
                 <div class="reveal bg-surface rounded-xl overflow-hidden shadow-sm">
@@ -173,15 +173,15 @@
                 ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
                 ['PT Krakatau Steel', __('messages.about_page.client_steel_type')],
                 ['Indonesia Power', __('messages.about_page.client_power_type')],
-                ['PT Lestari Banten Energi','Coal Fired Power Plant'],
-                ['But. Beijing Power Electrical Company','International Partnership'],
-                ['The Second Construction Engineering Bireu','Construction Partner'],
-                ['China Harbor Indonesia','Harbor Engineering'],
-                ['But. CCCC China Harbor Consultant','Consultant Partner'],
-                ['PT. Hutama Karya','Construction Partner'],
-                ['PT. Dahana (Persero)','Mining & Energy'],
-                ['PT. Benteng Indo Raya','Construction Partner'],
-                ['KSO Tata Wasco','Joint Operation'],
+                ['PT Lestari Banten Energi', __('messages.about_page.client_coal_type')],
+                ['But. Beijing Power Electrical Company', __('messages.about_page.client_intl_type')],
+                ['The Second Construction Engineering Bireu', __('messages.about_page.client_construction_type')],
+                ['China Harbor Indonesia', __('messages.about_page.client_harbor_type')],
+                ['But. CCCC China Harbor Consultant', __('messages.about_page.client_consultant_type')],
+                ['PT. Hutama Karya', __('messages.about_page.client_construction_type')],
+                ['PT. Dahana (Persero)', __('messages.about_page.client_mining_type')],
+                ['PT. Benteng Indo Raya', __('messages.about_page.client_construction_type')],
+                ['KSO Tata Wasco', __('messages.about_page.client_joint_type')],
             ] as [$name, $type])
                 <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center">
                     <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
