@@ -21,10 +21,10 @@
                 <p class="text-muted leading-relaxed">{{ __('messages.about_page.desc3') }}</p>
             </div>
             <div class="reveal-right grid grid-cols-2 gap-3">
-                <img src="{{ asset('images/IMG-20130702-00431_n.webp') }}" class="rounded-xl w-full h-44 object-cover" alt="">
-                <img src="{{ asset('images/20150420_095922.webp') }}" class="rounded-xl w-full h-44 object-cover" alt="">
-                <img src="{{ asset('images/20170808_111534-1024x768.webp') }}" class="rounded-xl w-full h-44 object-cover" alt="">
-                <img src="{{ asset('images/20171120_162657-1024x768.webp') }}" class="rounded-xl w-full h-44 object-cover" alt="">
+                <img src="{{ asset('images/IMG-20130702-00431_n.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
+                <img src="{{ asset('images/20150420_095922.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
+                <img src="{{ asset('images/20170808_111534-1024x768.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
+                <img src="{{ asset('images/20171120_162657-1024x768.jpg') }}" class="rounded-xl w-full h-44 object-cover" alt="">
             </div>
         </div>
     </div>
@@ -81,7 +81,7 @@
         <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.scope_title') }}</h2>
         <div class="grid md:grid-cols-3 gap-6">
             @foreach([
-                ['Civil Work', 'sipil1.webp', [
+                ['Civil Work', 'sipil1.jpg', [
                     __('messages.about_page.civil_foundation'),
                     'Structure Concrete',
                     'Dike, Tank Foundation, Heavy Equipment Foundation',
@@ -89,27 +89,27 @@
                     'Road and Pavement','Graveling',
                     __('messages.about_page.civil_sanitation'),'U/G Facilities',
                 ]],
-                [__('messages.about_page.construction_scope'), 'konstruksi.webp', [
+                [__('messages.about_page.construction_scope'), 'konstruksi.jpg', [
                     'Erection of Equipment',
                     'Piping Installation',
                     'Thermal Insulation',
                     'Painting and Sand Blasting',
                 ]],
-                ['Heavy Equipment', 'alat-berat.webp', [
+                ['Heavy Equipment', 'alat-berat.jpg', [
                     'Excavator','Breaker','Loader',
                     'Trucking / Dump Truck','Forklift','Crane',
                 ]],
-                ['Maintenance', 'Pekerjaan-PUMPIT.webp', [
+                ['Maintenance', 'Pekerjaan-PUMPIT.jpg', [
                     'Repair & Maintenance Work of Paint Equipment',
                     'Retubing Work of Heat Exchanger',
                 ]],
-                ['Building', 'about-header.webp', [
+                ['Building', 'about-header.jpg', [
                     __('messages.about_page.building_foundation'),'Wall & Roof',
                     'Interior & Exterior','Architectural',
                     __('messages.about_page.building_renovation'),
                     __('messages.about_page.building_demolition'),__('messages.about_page.building_design_build'),
                 ]],
-                ['General Facilities', '20140606_094835.webp', [
+                ['General Facilities', '20140606_094835.jpg', [
                     'Landscape',
                     'Public Facilities (Temporary & Permanent)',
                     'Site Preparation','Embankment',
@@ -139,7 +139,7 @@
 <section class="bg-surface py-16">
     <div class="max-w-7xl mx-auto px-5">
         <div class="grid md:grid-cols-2 gap-10 items-center">
-            <img src="{{ asset('images/sipil-struktur.webp') }}" class="reveal-left rounded-xl w-full h-64 object-cover" alt="">
+            <img src="{{ asset('images/sipil-struktur.jpg') }}" class="reveal-left rounded-xl w-full h-64 object-cover" alt="">
             <div class="reveal-right">
                 <p class="text-primary text-xs font-bold tracking-[0.3em] mb-3 uppercase">{{ __('messages.about_page.civil_struct_label') }}</p>
                 <h2 class="text-ink text-3xl font-black mb-5">{{ __('messages.about_page.civil_struct_title') }}</h2>
@@ -193,13 +193,13 @@
         <h2 class="reveal text-ink text-3xl font-black mb-10">{{ __('messages.about_page.legality_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-5 items-stretch">
             @foreach([
-                ['Akta Pendirian PT. Indra Jaya Abadi','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.webp'],
-                ['Akta Berita Acara Rapat','28 Agustus 2014 — Notaris JONIFA, SH','Akta-PT.webp'],
-                ['Akta Pernyataan Keputusan Rapat','No. 22 — 15 Januari 2017','Akta-Perubahan.webp'],
-                ['Sertifikat Badan Usaha Jasa Pelaksana Konstruksi','No. 0183549 — LPJK Provinsi Banten','SBU-PT.-Indra-Jaya-Abadi-1.webp'],
-                ['Ijin Usaha Jasa Konstruksi Nasional','No. 1-3604-000462-2-00037','SBU-PT.-Indra-Jaya-Abadi-2.webp'],
-                ['Surat Izin Usaha Perdagangan (SIUP) Menengah','No. 503/000020/30-01-DPMPTSP','SIUP-Menengah.webp'],
-                ['Tanda Daftar Perusahaan Perseroan Terbatas','No. TDP 300114201800','TDP-PT.-Indra-Jaya-Abadi.webp'],
+                ['Akta Pendirian PT. Indra Jaya Abadi','No. 93 — 14 Agustus 2006','Akta-Pendirian-PT.-Indra-Jaya-Abadi.jpg'],
+                ['Akta Berita Acara Rapat','28 Agustus 2014 — Notaris JONIFA, SH','Akta-PT.jpg'],
+                ['Akta Pernyataan Keputusan Rapat','No. 22 — 15 Januari 2017','Akta-Perubahan.jpg'],
+                ['Sertifikat Badan Usaha Jasa Pelaksana Konstruksi','No. 0183549 — LPJK Provinsi Banten','SBU-PT.-Indra-Jaya-Abadi-1.jpg'],
+                ['Ijin Usaha Jasa Konstruksi Nasional','No. 1-3604-000462-2-00037','SBU-PT.-Indra-Jaya-Abadi-2.jpg'],
+                ['Surat Izin Usaha Perdagangan (SIUP) Menengah','No. 503/000020/30-01-DPMPTSP','SIUP-Menengah.jpg'],
+                ['Tanda Daftar Perusahaan Perseroan Terbatas','No. TDP 300114201800','TDP-PT.-Indra-Jaya-Abadi.jpg'],
             ] as [$name, $desc, $img])
                 <div class="reveal group h-full">
                     <div class="rounded-xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col h-full">

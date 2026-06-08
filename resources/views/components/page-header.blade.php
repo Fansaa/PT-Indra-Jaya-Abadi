@@ -1,4 +1,4 @@
-@props(['title', 'subtitle' => null, 'bg' => 'images/bg_head1-1024x421.webp'])
+@props(['title', 'subtitle' => null, 'bg' => 'images/bg_head1-1024x421.jpg'])
 <section class="relative pt-32 pb-14 overflow-hidden">
     <div class="absolute inset-0">
         <img src="{{ asset($bg) }}" alt="" class="w-full h-full object-cover">
