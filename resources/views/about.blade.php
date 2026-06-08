@@ -164,7 +164,7 @@
 {{-- Corporation Partnership --}}
 <section class="bg-navy-dark min-h-screen flex items-center py-20">
     <div class="max-w-7xl mx-auto px-5 w-full">
-        <p class="reveal text-white/40 text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
         <h2 class="reveal text-white text-3xl font-black text-center mb-10">{{ __('messages.about_page.partnership_title') }}</h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
             @foreach([
@@ -176,6 +176,10 @@
                 ['The Second Construction Engineering Bireu','Construction Partner'],
                 ['China Harbor Indonesia','Harbor Engineering'],
                 ['But. CCCC China Harbor Consultant','Consultant Partner'],
+                ['PT. Hutama Karya','Construction Partner'],
+                ['PT. Dahana (Persero)','Mining & Energy'],
+                ['PT. Benteng Indo Raya','Construction Partner'],
+                ['KSO Tata Wasco','Joint Operation'],
             ] as [$name, $type])
                 <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center">
                     <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
