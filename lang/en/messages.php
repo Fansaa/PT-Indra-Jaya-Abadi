@@ -22,7 +22,7 @@ return [
         'civil_desc' => 'Large-scale civil work including foundation, structure, and infrastructure.',
         'construction_title' => 'Construction',
         'construction_desc' => 'Construction and installation services for large-scale industrial equipment.',
-        'work_title' => 'Type of Work',
+        'work_title' => 'Heavy Equipment',
         'work_desc' => 'Cut & fill, land clearing, reclamation, backfilling, and other earthworks.',
         'trucking_title' => 'Trucking',
         'trucking_desc' => 'Dump truck fleet for hauling soil, sand, stone, and construction materials.',

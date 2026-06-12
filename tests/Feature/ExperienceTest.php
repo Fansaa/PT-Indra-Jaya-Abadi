@@ -52,9 +52,9 @@ it('navbar shows experience link not equipment', function () {
         ->assertDontSee('/equipment');
 });
 
-it('home shows jenis pekerjaan and trucking cards', function () {
+it('home shows alat berat and trucking cards', function () {
     get('/')
         ->assertOk()
-        ->assertSee('Jenis Pekerjaan')
+        ->assertSee('Alat Berat')
         ->assertSee('Trucking');
 });

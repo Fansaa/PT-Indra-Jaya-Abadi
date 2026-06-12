@@ -22,7 +22,7 @@ return [
         'civil_desc' => 'Pengerjaan sipil skala besar mencakup pondasi, struktur, dan infrastruktur.',
         'construction_title' => 'Konstruksi',
         'construction_desc' => 'Layanan konstruksi dan instalasi peralatan industri berskala besar.',
-        'work_title' => 'Jenis Pekerjaan',
+        'work_title' => 'Alat Berat',
         'work_desc' => 'Cut & fill, land clearing, reklamasi, pengurugan, dan pekerjaan tanah lainnya.',
         'trucking_title' => 'Trucking',
         'trucking_desc' => 'Armada dump truck untuk pengangkutan tanah, pasir, batu, dan material konstruksi.',
