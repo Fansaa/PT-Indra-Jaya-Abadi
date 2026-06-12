@@ -25,7 +25,7 @@ class StatsWidget extends StatsOverviewWidget
                 ->description('Dokumentasi foto')
                 ->color('success'),
             Stat::make('Pengalaman', Experience::count())
-                ->description('Unit alat terdaftar')
+                ->description('Pengalaman proyek tercatat')
                 ->color('warning'),
             Stat::make('Pesan Masuk', Contact::count())
                 ->description($unreadContacts > 0 ? "{$unreadContacts} belum dibaca" : 'Semua sudah dibaca')

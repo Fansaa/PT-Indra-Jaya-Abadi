@@ -14,7 +14,7 @@ class SitemapController extends Controller
             ->add(Url::create('/about')->setPriority(0.8)->setChangeFrequency('monthly'))
             ->add(Url::create('/projects')->setPriority(0.9)->setChangeFrequency('weekly'))
             ->add(Url::create('/gallery')->setPriority(0.7)->setChangeFrequency('weekly'))
-            ->add(Url::create('/equipment')->setPriority(0.7)->setChangeFrequency('monthly'));
+            ->add(Url::create('/experience')->setPriority(0.7)->setChangeFrequency('monthly'));
 
         Project::all()->each(function (Project $project) use ($sitemap) {
             $sitemap->add(
