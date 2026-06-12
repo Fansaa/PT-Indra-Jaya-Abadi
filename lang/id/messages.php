@@ -145,6 +145,11 @@ return [
         'trucking_item1' => 'Pengangkutan tanah, pasir, dan batu',
         'trucking_item2' => 'Armada dump truck untuk material konstruksi',
         'trucking_item3' => 'Distribusi material antar lokasi proyek',
+        'equipment_item1' => 'Cut & Fill (pemotongan & perataan lahan)',
+        'equipment_item2' => 'Land Clearing & pembersihan lahan',
+        'equipment_item3' => 'Reklamasi & pengurugan',
+        'equipment_item4' => 'Pemberaian batu & pembongkaran',
+        'equipment_item5' => 'Pekerjaan tanah & timbunan',
     ],
     'legality' => [
         'akta_name' => 'Akta Pendirian',

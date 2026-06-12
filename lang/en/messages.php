@@ -145,6 +145,11 @@ return [
         'trucking_item1' => 'Hauling of soil, sand, and stone',
         'trucking_item2' => 'Dump truck fleet for construction materials',
         'trucking_item3' => 'Material distribution between project sites',
+        'equipment_item1' => 'Cut & Fill (land cutting & leveling)',
+        'equipment_item2' => 'Land clearing',
+        'equipment_item3' => 'Reclamation & backfilling',
+        'equipment_item4' => 'Rock breaking & demolition',
+        'equipment_item5' => 'Earthworks & embankment',
     ],
     'legality' => [
         'akta_name' => 'Deed of Establishment',

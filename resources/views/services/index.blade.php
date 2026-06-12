@@ -27,8 +27,11 @@
                     __('messages.about_page.scope_painting'),
                 ]],
                 [__('messages.scope_titles.equipment'), 'cut-and-fill.jpg', [
-                    __('messages.about_page.scope_excavator'), __('messages.about_page.scope_breaker'), __('messages.about_page.scope_loader'),
-                    __('messages.about_page.scope_trucking'), __('messages.about_page.scope_forklift'), __('messages.about_page.scope_crane'),
+                    __('messages.work_page.equipment_item1'),
+                    __('messages.work_page.equipment_item2'),
+                    __('messages.work_page.equipment_item3'),
+                    __('messages.work_page.equipment_item4'),
+                    __('messages.work_page.equipment_item5'),
                 ]],
                 [__('messages.scope_titles.trucking'), 'trucking.jpg', [
                     __('messages.work_page.trucking_item1'),
