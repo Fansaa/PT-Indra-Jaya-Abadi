@@ -157,8 +157,40 @@ Kalau hilang, buat ulang dengan perintah di poin 5 dan 6 di atas.
 ## Checklist Setelah Update
 
 - [ ] File PHP/Blade ter-upload
-- [ ] `php artisan view:clear && view:cache` dijalankan
-- [ ] Kalau ada perubahan CSS/JS: `npm run build` lokal + upload `public/build/` + copy ke `public_html/build/`
-- [ ] Kalau ada migration baru: `php artisan migrate --force`
+- [ ] `php artisan optimize:clear` (WAJIB — bukan cuma view:clear; route cache lama bikin route baru 404)
+- [ ] Kalau ada file yang DIHAPUS (mis. resource lama): hapus manual di server — upload/extract zip TIDAK menghapus file lama
+- [ ] Kalau ada perubahan CSS/JS: `npm run build` lokal + upload `public/build/` + `cp -r public/build/* ../build/`
+- [ ] Kalau ada migration baru: `php artisan migrate --force` (+ `db:seed --class=XxxSeeder --force` bila perlu)
 - [ ] Cek website masih jalan: `https://indrajayaabadi.co.id`
 - [ ] Cek admin masih bisa login: `https://indrajayaabadi.co.id/admin`
+
+---
+
+## Masalah Deploy Update Kedua (2026-06-12)
+
+### 7. Path app root sebenarnya
+**Fakta:** Root Laravel di server = `~/public_html/indra-jaya-abadi-web` (BUKAN `~/indra-jaya-abadi-web`).
+Served docroot = `~/public_html/`. Build dilayani dari `~/public_html/build/` (copy manual, bukan symlink).
+`~/public_html/images` = symlink ke `~/public_html/indra-jaya-abadi-web/public/images/`.
+
+### 8. ZIP dari Windows rusak di Linux
+**Masalah:** `Compress-Archive` (PowerShell) bikin separator backslash `\` → di Linux jadi nama file literal, folder tidak terbentuk.
+**Solusi:** Bikin zip pakai PHP `ZipArchive` (forward-slash) atau `zip` di git-bash. Verifikasi: `unzip -l file.zip` harus tampak `app/...` bukan `app\...`.
+
+### 9. Route baru 404 setelah deploy
+**Sebab:** route cache lama (`route:cache` dari deploy awal).
+**Solusi:** `php artisan optimize:clear` (clear route+config+view+cache sekaligus).
+
+### 10. Admin 500 setelah hapus fitur
+**Sebab:** File Filament Resource lama (mis. EquipmentResource) masih ada padahal tabelnya sudah di-drop → query tabel yang tidak ada.
+**Solusi:** Hapus manual semua file fitur yang dibuang (Model, Controller, Observer, Resource, Seeder, View) lalu `optimize:clear`.
+
+### 11. Kolom angka besar `unsigned` ditolak (Out of range)
+**Error:** `SQLSTATE[22003] Out of range value for column 'contract_amount'` untuk nilai mis. `2596006772`, padahal kolom `bigint unsigned`.
+**Sebab:** Nilai di rentang 2³¹–2³² di-bind PDO sebagai signed int 32-bit → jadi negatif → ditolak kolom unsigned. Nilai di atas 2³² (mis. 146410000000) malah aman.
+**Solusi:** Simpan sebagai string — cast model `'contract_amount' => 'string'` + `(string)$amount` di seeder.
+
+### 12. GA4 & Search Console
+**Setup:** `.env` server tambah `GOOGLE_ANALYTICS_ID` + `GOOGLE_SITE_VERIFICATION`, lalu `config:clear`.
+Verifikasi live: `curl -s https://indrajayaabadi.co.id | grep -E "google-site-verification|G-"`.
+Lalu Verify di Search Console + submit `sitemap.xml`.
