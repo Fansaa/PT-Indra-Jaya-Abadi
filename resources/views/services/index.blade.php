@@ -18,7 +18,7 @@
                     __('messages.about_page.scope_dike'),
                     __('messages.about_page.scope_retaining'), __('messages.about_page.scope_paving'),
                     __('messages.about_page.scope_road_pavement'), __('messages.about_page.scope_graveling'),
-                    __('messages.about_page.civil_sanitation'), 'U/G Facilities',
+                    __('messages.about_page.civil_sanitation'), __('messages.work_page.civil_underground'),
                 ]],
                 [__('messages.about_page.construction_scope'), 'konstruksi.jpg', [
                     __('messages.about_page.scope_erection'),

@@ -150,6 +150,7 @@ return [
         'equipment_item3' => 'Reklamasi & pengurugan',
         'equipment_item4' => 'Pemberaian batu & pembongkaran',
         'equipment_item5' => 'Pekerjaan tanah & timbunan',
+        'civil_underground' => 'Fasilitas Bawah Tanah (U/G)',
     ],
     'legality' => [
         'akta_name' => 'Akta Pendirian',

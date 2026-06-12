@@ -150,6 +150,7 @@ return [
         'equipment_item3' => 'Reclamation & backfilling',
         'equipment_item4' => 'Rock breaking & demolition',
         'equipment_item5' => 'Earthworks & embankment',
+        'civil_underground' => 'Underground (U/G) Facilities',
     ],
     'legality' => [
         'akta_name' => 'Deed of Establishment',
