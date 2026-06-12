@@ -23,3 +23,11 @@ it('falls back to description_id when en empty', function () {
     app()->setLocale('en');
     expect($e->localized('description'))->toBe('Reklamasi');
 });
+
+it('seeds 26 experiences in order', function () {
+    (new \Database\Seeders\ExperienceSeeder())->run();
+    expect(Experience::count())->toBe(26);
+    expect(Experience::ordered()->first()->description_id)->toBe('ESP');
+    expect(Experience::ordered()->get()->last()->description_id)->toBe('Land Clearing');
+    expect(Experience::where('sort_order', 9)->first()->contract_amount)->toBe(146410000000);
+});
