@@ -44,3 +44,10 @@ it('renders the experience page with seeded data', function () {
 it('shows empty state when no experiences', function () {
     get('/experience')->assertOk();
 });
+
+it('navbar shows experience link not equipment', function () {
+    get('/')
+        ->assertOk()
+        ->assertSee('/experience')
+        ->assertDontSee('/equipment');
+});

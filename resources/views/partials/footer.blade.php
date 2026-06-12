@@ -20,7 +20,7 @@
                 <a href="{{ url('/about') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.about') }}</a>
                 <a href="{{ url('/projects') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.projects') }}</a>
                 <a href="{{ url('/gallery') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.gallery') }}</a>
-                <a href="{{ url('/equipment') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.equipment') }}</a>
+                <a href="{{ url('/experience') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.experience') }}</a>
             </nav>
         </div>
     </div>
