@@ -2,11 +2,12 @@
     <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="text-primary text-xs font-bold tracking-[0.3em] mb-4 uppercase">{{ __('messages.sections.services') }}</p>
         <h2 class="text-ink text-4xl md:text-5xl font-black mb-14">{{ __('messages.sections.services') }}</h2>
-        <div class="grid md:grid-cols-3 gap-8">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
             @foreach([
                 ['title' => __('messages.services_data.civil_title'), 'img' => 'sipil1.jpg', 'desc' => __('messages.services_data.civil_desc')],
                 ['title' => __('messages.services_data.construction_title'), 'img' => 'konstruksi.jpg', 'desc' => __('messages.services_data.construction_desc')],
-                ['title' => __('messages.services_data.equipment_title'), 'img' => 'alat-berat.jpg', 'desc' => __('messages.services_data.equipment_desc')],
+                ['title' => __('messages.services_data.work_title'), 'img' => 'cut-and-fill.jpg', 'desc' => __('messages.services_data.work_desc')],
+                ['title' => __('messages.services_data.trucking_title'), 'img' => 'trucking.jpg', 'desc' => __('messages.services_data.trucking_desc')],
             ] as $svc)
                 <div class="reveal bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
                     <div class="relative h-72 overflow-hidden">

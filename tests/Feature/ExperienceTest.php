@@ -51,3 +51,10 @@ it('navbar shows experience link not equipment', function () {
         ->assertSee('/experience')
         ->assertDontSee('/equipment');
 });
+
+it('home shows jenis pekerjaan and trucking cards', function () {
+    get('/')
+        ->assertOk()
+        ->assertSee('Jenis Pekerjaan')
+        ->assertSee('Trucking');
+});
