@@ -1,14 +1,6 @@
 <?php
-use App\Models\{Equipment, GalleryPhoto, Certification, Contact};
+use App\Models\{GalleryPhoto, Certification, Contact};
 uses(\Illuminate\Foundation\Testing\RefreshDatabase::class);
-
-it('creates equipment with localized name', function () {
-    $e = Equipment::create(['name_id' => 'Ekskavator', 'name_en' => 'Excavator',
-        'type' => 'Excavator', 'available' => true, 'specs' => ['cap' => '20T']]);
-    app()->setLocale('en');
-    expect($e->localized('name'))->toBe('Excavator');
-    expect($e->specs['cap'])->toBe('20T');
-});
 
 it('orders gallery photos', function () {
     GalleryPhoto::create(['title' => 'B', 'image' => 'b.jpg', 'order' => 2]);

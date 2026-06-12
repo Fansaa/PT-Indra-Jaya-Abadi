@@ -3,7 +3,7 @@
 namespace App\Filament\Widgets;
 
 use App\Models\Contact;
-use App\Models\Equipment;
+use App\Models\Experience;
 use App\Models\GalleryPhoto;
 use App\Models\Project;
 use Filament\Widgets\StatsOverviewWidget;
@@ -24,7 +24,7 @@ class StatsWidget extends StatsOverviewWidget
             Stat::make('Foto Galeri', GalleryPhoto::count())
                 ->description('Dokumentasi foto')
                 ->color('success'),
-            Stat::make('Alat Berat', Equipment::count())
+            Stat::make('Pengalaman', Experience::count())
                 ->description('Unit alat terdaftar')
                 ->color('warning'),
             Stat::make('Pesan Masuk', Contact::count())

@@ -1,5 +1,5 @@
 <?php
-use App\Models\{Project, Equipment, GalleryPhoto};
+use App\Models\{Project, GalleryPhoto};
 use function Pest\Laravel\get;
 uses(\Illuminate\Foundation\Testing\RefreshDatabase::class);
 
@@ -13,9 +13,8 @@ it('shows a project detail', function () {
     get('/projects/'.$p->slug)->assertOk()->assertSee('Detail X');
 });
 
-it('renders gallery and equipment', function () {
+it('renders gallery and returns 404 for removed equipment route', function () {
     GalleryPhoto::create(['title' => 'G1', 'image' => 'g.jpg']);
-    Equipment::create(['name_id' => 'Ekskavator', 'type' => 'Excavator']);
     get('/gallery')->assertOk();
-    get('/equipment')->assertOk()->assertSee('Ekskavator');
+    get('/equipment')->assertNotFound();
 });
