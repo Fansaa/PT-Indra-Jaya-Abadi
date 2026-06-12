@@ -44,7 +44,7 @@ class ExperienceSeeder extends Seeder
                 'period' => $period,
                 'owner' => $owner,
                 'client' => $client,
-                'contract_amount' => $amount,
+                'contract_amount' => (string) $amount,
                 'sort_order' => $i + 1,
             ]);
         }

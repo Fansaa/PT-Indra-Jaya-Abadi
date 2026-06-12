@@ -10,7 +10,9 @@ class Experience extends Model {
 
     protected $fillable = ['description_id', 'description_en', 'contract_no',
         'period', 'owner', 'client', 'contract_amount', 'sort_order'];
-    protected $casts = ['contract_amount' => 'integer', 'sort_order' => 'integer'];
+    // contract_amount kept as string: values in (2^31, 2^32) bind as signed int via
+    // native PDO prepares and get rejected by the unsigned column. String binding avoids it.
+    protected $casts = ['contract_amount' => 'string', 'sort_order' => 'integer'];
 
     public function getActivitylogOptions(): LogOptions
     {

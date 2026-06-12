@@ -16,7 +16,7 @@ it('creates an experience with localized description', function () {
     ]);
     app()->setLocale('en');
     expect($e->localized('description'))->toBe('Cut and Fill Work');
-    expect($e->contract_amount)->toBe(146410000000);
+    expect($e->contract_amount)->toBe('146410000000');
 });
 
 it('falls back to description_id when en empty', function () {
@@ -30,7 +30,7 @@ it('seeds 26 experiences in order', function () {
     expect(Experience::count())->toBe(26);
     expect(Experience::ordered()->first()->description_id)->toBe('ESP');
     expect(Experience::ordered()->get()->last()->description_id)->toBe('Land Clearing');
-    expect(Experience::where('sort_order', 9)->first()->contract_amount)->toBe(146410000000);
+    expect(Experience::where('sort_order', 9)->first()->contract_amount)->toBe('146410000000');
 });
 
 it('renders the experience page with seeded data', function () {
