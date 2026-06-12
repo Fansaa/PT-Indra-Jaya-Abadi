@@ -48,7 +48,7 @@
                     __('messages.about_page.building_renovation'),
                     __('messages.about_page.building_demolition'), __('messages.about_page.building_design_build'),
                 ]],
-                [__('messages.scope_titles.general'), '20140606_094835.jpg', [
+                [__('messages.scope_titles.general'), 'sipil-struktur.jpg', [
                     __('messages.about_page.scope_landscape'),
                     __('messages.about_page.scope_public_facilities'),
                     __('messages.about_page.scope_site_prep'), __('messages.about_page.scope_embankment'),
