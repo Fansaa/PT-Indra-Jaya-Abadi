@@ -1,4 +1,6 @@
 *.log
+*.zip
+cookies.txt
 .DS_Store
 .env
 .env.backup
