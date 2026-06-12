@@ -112,20 +112,18 @@
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] text-center mb-6 uppercase">{{ __('messages.clients_section.klien_label') }}</p>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
             @foreach(config('clients.klien') as [$name, $type])
-                <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
-                    <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
-                    <div class="text-white/60 text-xs">{{ __('messages.partner_types.'.$type) }}</div>
+                <div class="reveal flex items-center justify-center bg-navy/50 border border-white/10 rounded-xl p-6 min-h-24 text-center hover:border-primary/50 transition-colors">
+                    <div class="text-white font-bold text-sm">{{ $name }}</div>
                 </div>
             @endforeach
         </div>
 
         {{-- Mitra --}}
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] text-center mb-6 uppercase">{{ __('messages.clients_section.mitra_label') }}</p>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="flex flex-wrap justify-center gap-6">
             @foreach(config('clients.mitra') as [$name, $type])
-                <div class="reveal bg-navy/30 border border-white/10 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
-                    <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
-                    <div class="text-white/60 text-xs">{{ __('messages.partner_types.'.$type) }}</div>
+                <div class="reveal flex items-center justify-center w-[calc(50%-0.75rem)] md:w-[calc(25%-1.125rem)] bg-navy/30 border border-white/10 rounded-xl p-6 min-h-24 text-center hover:border-primary/50 transition-colors">
+                    <div class="text-white font-bold text-sm">{{ $name }}</div>
                 </div>
             @endforeach
         </div>
