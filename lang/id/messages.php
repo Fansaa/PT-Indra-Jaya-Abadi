@@ -1,6 +1,6 @@
 <?php
 return [
-    'nav' => ['home' => 'Beranda', 'about' => 'Tentang', 'services' => 'Layanan', 'projects' => 'Proyek',
+    'nav' => ['home' => 'Beranda', 'about' => 'Tentang', 'work' => 'Jenis Pekerjaan', 'services' => 'Layanan', 'projects' => 'Proyek',
         'gallery' => 'Galeri', 'experience' => 'Pengalaman', 'contact' => 'Kontak'],
     'hero' => [
         'cta_services' => 'Lihat Layanan', 'cta_contact' => 'Hubungi Kami',
@@ -138,6 +138,13 @@ return [
         'maintenance' => 'Pemeliharaan',
         'building' => 'Bangunan',
         'general' => 'Fasilitas Umum',
+        'trucking' => 'Trucking',
+    ],
+    'work_page' => [
+        'subtitle' => 'Lingkup dan jenis pekerjaan yang dikerjakan PT Indra Jaya Abadi.',
+        'trucking_item1' => 'Pengangkutan tanah, pasir, dan batu',
+        'trucking_item2' => 'Armada dump truck untuk material konstruksi',
+        'trucking_item3' => 'Distribusi material antar lokasi proyek',
     ],
     'legality' => [
         'akta_name' => 'Akta Pendirian',

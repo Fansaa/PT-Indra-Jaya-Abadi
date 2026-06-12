@@ -58,3 +58,16 @@ it('home shows alat berat and trucking cards', function () {
         ->assertSee('Alat Berat')
         ->assertSee('Trucking');
 });
+
+it('services page shows work scope with trucking', function () {
+    get('/services')
+        ->assertOk()
+        ->assertSee('Trucking')
+        ->assertSee(__('messages.scope_titles.civil'));
+});
+
+it('about page no longer shows scope section title', function () {
+    get('/about')
+        ->assertOk()
+        ->assertDontSee(__('messages.about_page.scope_title'));
+});

@@ -1,6 +1,6 @@
 <?php
 return [
-    'nav' => ['home' => 'Home', 'about' => 'About', 'services' => 'Services', 'projects' => 'Projects',
+    'nav' => ['home' => 'Home', 'about' => 'About', 'work' => 'Type of Work', 'services' => 'Services', 'projects' => 'Projects',
         'gallery' => 'Gallery', 'experience' => 'Experience', 'contact' => 'Contact'],
     'hero' => [
         'cta_services' => 'Our Services', 'cta_contact' => 'Contact Us',
@@ -138,6 +138,13 @@ return [
         'maintenance' => 'Maintenance',
         'building' => 'Building',
         'general' => 'General Facilities',
+        'trucking' => 'Trucking',
+    ],
+    'work_page' => [
+        'subtitle' => 'Scope and types of work carried out by PT Indra Jaya Abadi.',
+        'trucking_item1' => 'Hauling of soil, sand, and stone',
+        'trucking_item2' => 'Dump truck fleet for construction materials',
+        'trucking_item3' => 'Material distribution between project sites',
     ],
     'legality' => [
         'akta_name' => 'Deed of Establishment',
