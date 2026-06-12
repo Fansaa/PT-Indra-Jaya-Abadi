@@ -103,28 +103,29 @@
 </section>
 
 {{-- Corporation Partnership --}}
-<section class="bg-navy-dark min-h-screen flex items-center py-20">
+<section id="klien-mitra" class="bg-navy-dark py-20 scroll-mt-24">
     <div class="max-w-7xl mx-auto px-5 w-full">
         <p class="reveal text-primary text-xs font-bold tracking-[0.3em] text-center mb-3 uppercase">{{ __('messages.about_page.partnership_label') }}</p>
-        <h2 class="reveal text-white text-3xl font-black text-center mb-10">{{ __('messages.about_page.partnership_title') }}</h2>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-            @foreach([
-                ['PT PLN (Persero)', __('messages.about_page.client_pln_type')],
-                ['PT Krakatau Steel', __('messages.about_page.client_steel_type')],
-                ['Indonesia Power', __('messages.about_page.client_power_type')],
-                ['PT Lestari Banten Energi', __('messages.about_page.client_coal_type')],
-                ['But. Beijing Power Electrical Company', __('messages.about_page.client_intl_type')],
-                ['The Second Construction Engineering Bireu', __('messages.about_page.client_construction_type')],
-                ['China Harbor Indonesia', __('messages.about_page.client_harbor_type')],
-                ['But. CCCC China Harbor Consultant', __('messages.about_page.client_consultant_type')],
-                ['PT. Hutama Karya', __('messages.about_page.client_construction_type')],
-                ['PT. Dahana (Persero)', __('messages.about_page.client_mining_type')],
-                ['PT. Benteng Indo Raya', __('messages.about_page.client_construction_type')],
-                ['KSO Tata Wasco', __('messages.about_page.client_joint_type')],
-            ] as [$name, $type])
-                <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center">
+        <h2 class="reveal text-white text-3xl font-black text-center mb-12">{{ __('messages.about_page.partnership_title') }}</h2>
+
+        {{-- Klien --}}
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] text-center mb-6 uppercase">{{ __('messages.clients_section.klien_label') }}</p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+            @foreach(config('clients.klien') as [$name, $type])
+                <div class="reveal bg-navy/50 border border-white/10 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
                     <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
-                    <div class="text-white/60 text-xs">{{ $type }}</div>
+                    <div class="text-white/60 text-xs">{{ __('messages.partner_types.'.$type) }}</div>
+                </div>
+            @endforeach
+        </div>
+
+        {{-- Mitra --}}
+        <p class="reveal text-primary text-xs font-bold tracking-[0.3em] text-center mb-6 uppercase">{{ __('messages.clients_section.mitra_label') }}</p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            @foreach(config('clients.mitra') as [$name, $type])
+                <div class="reveal bg-navy/30 border border-white/10 rounded-xl p-6 text-center hover:border-primary/50 transition-colors">
+                    <div class="text-white font-bold text-sm mb-1">{{ $name }}</div>
+                    <div class="text-white/60 text-xs">{{ __('messages.partner_types.'.$type) }}</div>
                 </div>
             @endforeach
         </div>
