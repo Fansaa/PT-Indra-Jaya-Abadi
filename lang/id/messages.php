@@ -1,7 +1,7 @@
 <?php
 return [
     'nav' => ['home' => 'Beranda', 'about' => 'Tentang', 'services' => 'Layanan', 'projects' => 'Proyek',
-        'gallery' => 'Galeri', 'equipment' => 'Alat Berat', 'contact' => 'Kontak'],
+        'gallery' => 'Galeri', 'experience' => 'Pengalaman', 'contact' => 'Kontak'],
     'hero' => [
         'cta_services' => 'Lihat Layanan', 'cta_contact' => 'Hubungi Kami',
         'tagline' => 'Civil Work Specialist & Rental Heavy Equipment',
@@ -24,6 +24,10 @@ return [
         'construction_desc' => 'Layanan konstruksi dan instalasi peralatan industri berskala besar.',
         'equipment_title' => 'Sewa Alat Berat',
         'equipment_desc' => 'Armada alat berat lengkap dengan operator terlatih dan berpengalaman.',
+        'work_title' => 'Jenis Pekerjaan',
+        'work_desc' => 'Cut & fill, land clearing, reklamasi, pengurugan, dan pekerjaan tanah lainnya.',
+        'trucking_title' => 'Trucking',
+        'trucking_desc' => 'Armada dump truck untuk pengangkutan tanah, pasir, batu, dan material konstruksi.',
     ],
     'gallery_section' => [
         'label' => 'Galeri Proyek',
@@ -41,6 +45,8 @@ return [
         'equipment_unavailable' => 'Tidak Tersedia',
         'equipment_subtitle' => 'PT Indra Jaya Abadi menyediakan berbagai macam alat berat.',
         'equipment_empty' => 'Data alat berat belum tersedia.',
+        'experience_subtitle' => 'Daftar pengalaman proyek PT Indra Jaya Abadi.',
+        'experience_empty' => 'Data pengalaman belum tersedia.',
     ],
     'projects' => [
         'owner' => 'Owner',
@@ -166,4 +172,14 @@ return [
     'cat' => ['all' => 'Semua', 'civil' => 'Pekerjaan Sipil',
         'construction' => 'Konstruksi', 'equipment' => 'Alat Berat'],
     'common' => ['read_more' => 'Selengkapnya', 'view_all' => 'Lihat Semua'],
+    'experience' => [
+        'no' => 'No',
+        'description' => 'Deskripsi Pekerjaan',
+        'contract_no' => 'No Kontrak',
+        'period' => 'Periode',
+        'owner' => 'Owner',
+        'client' => 'Client',
+        'amount' => 'Nilai Kontrak',
+        'title' => 'Pengalaman Kerja',
+    ],
 ];

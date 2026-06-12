@@ -1,7 +1,7 @@
 <?php
 return [
     'nav' => ['home' => 'Home', 'about' => 'About', 'services' => 'Services', 'projects' => 'Projects',
-        'gallery' => 'Gallery', 'equipment' => 'Equipment', 'contact' => 'Contact'],
+        'gallery' => 'Gallery', 'experience' => 'Experience', 'contact' => 'Contact'],
     'hero' => [
         'cta_services' => 'Our Services', 'cta_contact' => 'Contact Us',
         'tagline' => 'Civil Work Specialist & Rental Heavy Equipment',
@@ -24,6 +24,10 @@ return [
         'construction_desc' => 'Construction and installation services for large-scale industrial equipment.',
         'equipment_title' => 'Heavy Equipment Rental',
         'equipment_desc' => 'Complete heavy equipment fleet with trained and experienced operators.',
+        'work_title' => 'Type of Work',
+        'work_desc' => 'Cut & fill, land clearing, reclamation, backfilling, and other earthworks.',
+        'trucking_title' => 'Trucking',
+        'trucking_desc' => 'Dump truck fleet for hauling soil, sand, stone, and construction materials.',
     ],
     'gallery_section' => [
         'label' => 'Project Gallery',
@@ -41,6 +45,8 @@ return [
         'equipment_unavailable' => 'Unavailable',
         'equipment_subtitle' => 'PT Indra Jaya Abadi provides various types of heavy equipment.',
         'equipment_empty' => 'No equipment data available.',
+        'experience_subtitle' => 'List of project experience of PT Indra Jaya Abadi.',
+        'experience_empty' => 'No experience data available yet.',
     ],
     'projects' => [
         'owner' => 'Owner',
@@ -166,4 +172,14 @@ return [
     'cat' => ['all' => 'All', 'civil' => 'Civil Work',
         'construction' => 'Construction', 'equipment' => 'Heavy Equipment'],
     'common' => ['read_more' => 'Read More', 'view_all' => 'View All'],
+    'experience' => [
+        'no' => 'No',
+        'description' => 'Work Description',
+        'contract_no' => 'Contract No',
+        'period' => 'Period',
+        'owner' => 'Owner',
+        'client' => 'Client',
+        'amount' => 'Contract Amount',
+        'title' => 'Work Experience',
+    ],
 ];
