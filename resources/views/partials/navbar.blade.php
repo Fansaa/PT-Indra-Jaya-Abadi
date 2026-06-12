@@ -6,9 +6,10 @@
         <div class="hidden lg:flex items-center gap-5 text-sm text-white/90">
             <a href="{{ url('/') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.home') }}</a>
             <a href="{{ url('/about') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.about') }}</a>
+            <a href="{{ url('/services') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.work') }}</a>
             <a href="{{ url('/projects') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.projects') }}</a>
             <a href="{{ url('/gallery') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.gallery') }}</a>
-            <a href="{{ url('/equipment') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.equipment') }}</a>
+            <a href="{{ url('/experience') }}" class="hover:text-primary transition-colors">{{ __('messages.nav.experience') }}</a>
 
             {{-- Language flag dropdown --}}
             <div class="relative ml-8" id="lang-dropdown-wrap">
@@ -39,9 +40,10 @@
     <div id="mobile-menu" class="lg:hidden hidden bg-navy-dark/95 backdrop-blur-md px-5 py-4 border-t border-white/10">
         <a href="{{ url('/') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.home') }}</a>
         <a href="{{ url('/about') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.about') }}</a>
+        <a href="{{ url('/services') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.work') }}</a>
         <a href="{{ url('/projects') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.projects') }}</a>
         <a href="{{ url('/gallery') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.gallery') }}</a>
-        <a href="{{ url('/equipment') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.equipment') }}</a>
+        <a href="{{ url('/experience') }}" class="block text-white/85 py-2 hover:text-primary">{{ __('messages.nav.experience') }}</a>
         <div class="flex gap-3 pt-2 border-t border-white/10">
             <a href="{{ route('locale.switch', 'id') }}" class="flex items-center gap-2 {{ app()->getLocale()==='id' ? 'opacity-100' : 'opacity-50' }}">
                 <x-flag-id class="w-6 h-4 rounded-sm" />

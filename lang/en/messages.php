@@ -1,7 +1,7 @@
 <?php
 return [
-    'nav' => ['home' => 'Home', 'about' => 'About', 'services' => 'Services', 'projects' => 'Projects',
-        'gallery' => 'Gallery', 'equipment' => 'Equipment', 'contact' => 'Contact'],
+    'nav' => ['home' => 'Home', 'about' => 'About', 'work' => 'Type of Work', 'services' => 'Services', 'projects' => 'Projects',
+        'gallery' => 'Gallery', 'experience' => 'Experience', 'contact' => 'Contact'],
     'hero' => [
         'cta_services' => 'Our Services', 'cta_contact' => 'Contact Us',
         'tagline' => 'Civil Work Specialist & Rental Heavy Equipment',
@@ -22,8 +22,10 @@ return [
         'civil_desc' => 'Large-scale civil work including foundation, structure, and infrastructure.',
         'construction_title' => 'Construction',
         'construction_desc' => 'Construction and installation services for large-scale industrial equipment.',
-        'equipment_title' => 'Heavy Equipment Rental',
-        'equipment_desc' => 'Complete heavy equipment fleet with trained and experienced operators.',
+        'work_title' => 'Heavy Equipment',
+        'work_desc' => 'Cut & fill, land clearing, reclamation, backfilling, and other earthworks.',
+        'trucking_title' => 'Trucking',
+        'trucking_desc' => 'Dump truck fleet for hauling soil, sand, stone, and construction materials.',
     ],
     'gallery_section' => [
         'label' => 'Project Gallery',
@@ -39,8 +41,8 @@ return [
         'gallery_empty' => 'No photos yet.',
         'equipment_available' => 'Available',
         'equipment_unavailable' => 'Unavailable',
-        'equipment_subtitle' => 'PT Indra Jaya Abadi provides various types of heavy equipment.',
-        'equipment_empty' => 'No equipment data available.',
+        'experience_subtitle' => 'List of project experience of PT Indra Jaya Abadi.',
+        'experience_empty' => 'No experience data available yet.',
     ],
     'projects' => [
         'owner' => 'Owner',
@@ -136,6 +138,18 @@ return [
         'maintenance' => 'Maintenance',
         'building' => 'Building',
         'general' => 'General Facilities',
+        'trucking' => 'Trucking',
+    ],
+    'work_page' => [
+        'subtitle' => 'Scope and types of work carried out by PT Indra Jaya Abadi.',
+        'trucking_item1' => 'Hauling of soil, sand, and stone',
+        'trucking_item2' => 'Dump truck fleet for construction materials',
+        'trucking_item3' => 'Material distribution between project sites',
+        'equipment_item1' => 'Cut & Fill (land cutting & leveling)',
+        'equipment_item2' => 'Land clearing',
+        'equipment_item3' => 'Reclamation & backfilling',
+        'equipment_item4' => 'Rock breaking & demolition',
+        'equipment_item5' => 'Earthworks & embankment',
     ],
     'legality' => [
         'akta_name' => 'Deed of Establishment',
@@ -166,4 +180,14 @@ return [
     'cat' => ['all' => 'All', 'civil' => 'Civil Work',
         'construction' => 'Construction', 'equipment' => 'Heavy Equipment'],
     'common' => ['read_more' => 'Read More', 'view_all' => 'View All'],
+    'experience' => [
+        'no' => 'No',
+        'description' => 'Work Description',
+        'contract_no' => 'Contract No',
+        'period' => 'Period',
+        'owner' => 'Owner',
+        'client' => 'Client',
+        'amount' => 'Contract Amount',
+        'title' => 'Work Experience',
+    ],
 ];

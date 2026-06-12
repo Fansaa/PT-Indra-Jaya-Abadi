@@ -1,7 +1,7 @@
 <?php
 return [
-    'nav' => ['home' => 'Beranda', 'about' => 'Tentang', 'services' => 'Layanan', 'projects' => 'Proyek',
-        'gallery' => 'Galeri', 'equipment' => 'Alat Berat', 'contact' => 'Kontak'],
+    'nav' => ['home' => 'Beranda', 'about' => 'Tentang', 'work' => 'Jenis Pekerjaan', 'services' => 'Layanan', 'projects' => 'Proyek',
+        'gallery' => 'Galeri', 'experience' => 'Pengalaman', 'contact' => 'Kontak'],
     'hero' => [
         'cta_services' => 'Lihat Layanan', 'cta_contact' => 'Hubungi Kami',
         'tagline' => 'Civil Work Specialist & Rental Heavy Equipment',
@@ -22,8 +22,10 @@ return [
         'civil_desc' => 'Pengerjaan sipil skala besar mencakup pondasi, struktur, dan infrastruktur.',
         'construction_title' => 'Konstruksi',
         'construction_desc' => 'Layanan konstruksi dan instalasi peralatan industri berskala besar.',
-        'equipment_title' => 'Sewa Alat Berat',
-        'equipment_desc' => 'Armada alat berat lengkap dengan operator terlatih dan berpengalaman.',
+        'work_title' => 'Alat Berat',
+        'work_desc' => 'Cut & fill, land clearing, reklamasi, pengurugan, dan pekerjaan tanah lainnya.',
+        'trucking_title' => 'Trucking',
+        'trucking_desc' => 'Armada dump truck untuk pengangkutan tanah, pasir, batu, dan material konstruksi.',
     ],
     'gallery_section' => [
         'label' => 'Galeri Proyek',
@@ -39,8 +41,8 @@ return [
         'gallery_empty' => 'Belum ada foto.',
         'equipment_available' => 'Tersedia',
         'equipment_unavailable' => 'Tidak Tersedia',
-        'equipment_subtitle' => 'PT Indra Jaya Abadi menyediakan berbagai macam alat berat.',
-        'equipment_empty' => 'Data alat berat belum tersedia.',
+        'experience_subtitle' => 'Daftar pengalaman proyek PT Indra Jaya Abadi.',
+        'experience_empty' => 'Data pengalaman belum tersedia.',
     ],
     'projects' => [
         'owner' => 'Owner',
@@ -136,6 +138,18 @@ return [
         'maintenance' => 'Pemeliharaan',
         'building' => 'Bangunan',
         'general' => 'Fasilitas Umum',
+        'trucking' => 'Trucking',
+    ],
+    'work_page' => [
+        'subtitle' => 'Lingkup dan jenis pekerjaan yang dikerjakan PT Indra Jaya Abadi.',
+        'trucking_item1' => 'Pengangkutan tanah, pasir, dan batu',
+        'trucking_item2' => 'Armada dump truck untuk material konstruksi',
+        'trucking_item3' => 'Distribusi material antar lokasi proyek',
+        'equipment_item1' => 'Cut & Fill (pemotongan & perataan lahan)',
+        'equipment_item2' => 'Land Clearing & pembersihan lahan',
+        'equipment_item3' => 'Reklamasi & pengurugan',
+        'equipment_item4' => 'Pemberaian batu & pembongkaran',
+        'equipment_item5' => 'Pekerjaan tanah & timbunan',
     ],
     'legality' => [
         'akta_name' => 'Akta Pendirian',
@@ -166,4 +180,14 @@ return [
     'cat' => ['all' => 'Semua', 'civil' => 'Pekerjaan Sipil',
         'construction' => 'Konstruksi', 'equipment' => 'Alat Berat'],
     'common' => ['read_more' => 'Selengkapnya', 'view_all' => 'Lihat Semua'],
+    'experience' => [
+        'no' => 'No',
+        'description' => 'Deskripsi Pekerjaan',
+        'contract_no' => 'No Kontrak',
+        'period' => 'Periode',
+        'owner' => 'Owner',
+        'client' => 'Client',
+        'amount' => 'Nilai Kontrak',
+        'title' => 'Pengalaman Kerja',
+    ],
 ];

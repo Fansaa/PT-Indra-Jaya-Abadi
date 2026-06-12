@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Filament\Resources\Equipment\Pages;
+namespace App\Filament\Resources\Experiences\Pages;
 
-use App\Filament\Resources\Equipment\EquipmentResource;
+use App\Filament\Resources\Experiences\ExperienceResource;
 use Filament\Actions\DeleteAction;
 use Filament\Resources\Pages\EditRecord;
 
-class EditEquipment extends EditRecord
+class EditExperience extends EditRecord
 {
-    protected static string $resource = EquipmentResource::class;
+    protected static string $resource = ExperienceResource::class;
 
     protected function getHeaderActions(): array
     {
