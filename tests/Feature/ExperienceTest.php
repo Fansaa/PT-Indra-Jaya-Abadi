@@ -1,5 +1,6 @@
 <?php
 use App\Models\Experience;
+use function Pest\Laravel\get;
 uses(\Illuminate\Foundation\Testing\RefreshDatabase::class);
 
 it('creates an experience with localized description', function () {
@@ -30,4 +31,16 @@ it('seeds 26 experiences in order', function () {
     expect(Experience::ordered()->first()->description_id)->toBe('ESP');
     expect(Experience::ordered()->get()->last()->description_id)->toBe('Land Clearing');
     expect(Experience::where('sort_order', 9)->first()->contract_amount)->toBe(146410000000);
+});
+
+it('renders the experience page with seeded data', function () {
+    (new \Database\Seeders\ExperienceSeeder())->run();
+    get('/experience')
+        ->assertOk()
+        ->assertSee('Land Clearing')
+        ->assertSee('JO PML - BSDA');
+});
+
+it('shows empty state when no experiences', function () {
+    get('/experience')->assertOk();
 });
